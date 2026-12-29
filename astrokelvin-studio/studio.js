@@ -1,16 +1,17 @@
 const $ = s => document.querySelector(s);
 const english = {
+  era:'Contains modified Copernicus Climate Change Service information 2017. Neither the European Commission nor ECMWF is responsible for any use that may be made of this information.',
   before:'Previous', after:'Next',
   gallery:'Simulations', model:'Physics', credits:'Credits', eyebrow:'Astrophysics lab',
-  intro:'Explore the Codex plugin’s 12 simulation skills, from planetary orbits to colliding black holes.',
+  intro:'Explore the Codex plugin’s 13 simulation skills, from planetary orbits to colliding black holes.',
   watch:'Watch simulation',how:'How it works',limit:'What the model leaves out',file:'Open MP4',
   proof:'What do the data confirm?',
   stats:'We held back the final part of each supernova light curve and compared V2 with a baseline that repeats the last known magnitude.',
   result:'13 of 24 scenarios',
-  compare:'V2 had lower error in those 13 cases. Across all 285 held-out measurements, the baseline did better at 0.829 versus 0.865 mag. This test evaluates V2 brightness. Gas structure and V3 maps need separate tests.',
+  compare:'V2 had lower error in those 13 cases. Across all 285 held-out measurements, the baseline did better at 0.829 versus 0.865 mag. This test evaluates V2 brightness. Gas structure and images in V3 and V4 need separate tests.',
   access:'The gallery is public. The plugin and datasets remain private. All films are silent. Some have on-screen text in Portuguese.',
   original:'Simulations by Kevyn em Kelvin. The institutions credited here supplied data and do not endorse this project.',
-  textures:'Earth clouds, Saturn and its rings adapted from',
+  textures:'Earth V2 clouds, Saturn and its rings adapted from',
   changes:'. We changed projection, lighting, colour, opacity and motion.',
   sources:'Sources and licences by scene', back:'Back to top ↑'
 };
@@ -35,41 +36,41 @@ const scenes = [
     ]
   },
   {
-    "id": "merger9",
-    "skill": "Cinematic · V9",
+    "id": "merger10",
+    "skill": "Cinematic · V10",
     "seconds": 15,
     "pt": [
       "Fusão de galáxias",
-      "O que estica os braços das galáxias?",
-      "Duas galáxias com razão de massas de 0,86",
-      "Observe as caudas de estrelas que se formam durante a passagem. A atração gravitacional varia entre o lado próximo e o distante de cada disco. A V9 refina a malha onde a poeira se concentra.",
-      "O par é hipotético. A dinâmica usa unidades adimensionais e as cores ilustram o efeito da poeira sobre a luz."
+      "Onde o gás se concentra?",
+      "Um encontro com razão de massas de 0,86",
+      "Observe as caudas de estrelas e as faixas escuras de poeira. A V10 ajusta a escala de cálculo do gás à concentração das partículas vizinhas. Regiões mais densas podem ser examinadas em escalas menores.",
+      "O par é hipotético e o relógio usa unidades do modelo. As cores e a luminosidade são aproximadas."
     ],
     "en": [
       "Galaxy merger",
-      "What stretches the spiral arms?",
-      "Two galaxies with a mass ratio of 0.86",
-      "Watch the stellar tails form during the close pass. The near and far sides of each disk feel different gravitational pulls. V9 refines the grid where dust concentrates.",
-      "The pair is hypothetical. The dynamics use dimensionless units and the colours illustrate how dust affects the light."
+      "Where does gas collect?",
+      "A pair with a mass ratio of 0.86",
+      "Follow the stellar tails and dark dust lanes. V10 adjusts the gas smoothing scale to the local concentration of neighbouring particles. Denser regions can be examined at smaller scales.",
+      "The pair is hypothetical and the clock uses model units. Colours and luminosities are approximate."
     ]
   },
   {
-    "id": "bands",
-    "skill": "Transients · V3",
+    "id": "clumps",
+    "skill": "Transients · V4",
     "seconds": 8,
     "pt": [
-      "Uma explosão em quatro bandas",
-      "Como muda a luz da supernova?",
-      "Tipo IIn inspirado em SN 2010jl",
-      "Compare as colunas da esquerda para a direita. Elas mostram ultravioleta, luz visível e duas bandas do infravermelho próximo. A linha central calcula como a luz atravessa o gás em instantes diferentes.",
-      "A primeira linha usa a V2 como referência. A última acrescenta filamentos ilustrativos. As cores são atribuídas e a exposição e a escala mudam ao longo do filme."
+      "Arcos na supernova",
+      "Como nascem os arcos luminosos?",
+      "SN 2010jl · 0,45 a 430 dias no modelo",
+      "Olhe acima e abaixo da faixa central. À esquerda, a V3+ acrescenta textura à imagem. À direita, a V4 calcula como os trechos da casca que encontram gás mais denso desaceleram. As dobras se sobrepõem na projeção e formam arcos claros.",
+      "A distribuição dos grumos é hipotética. O cálculo divide a casca em setores sem pressão lateral. As observações não resolvem esses arcos individuais."
     ],
     "en": [
-      "Four views of an explosion",
-      "How does the light change across bands?",
-      "Type IIn inspired by SN 2010jl",
-      "Read the columns left to right for ultraviolet, visible light and two near-infrared bands. The middle row models light passing through the gas at different times.",
-      "The top row shows V2 for comparison. The bottom row adds illustrative filaments. Colours are assigned, and the exposure and scale vary over time."
+      "Supernova arcs",
+      "What creates the bright arcs?",
+      "SN 2010jl · Model days 0.45 to 430",
+      "Look above and below the central band. V3+ on the left adds texture to the image. On the right, V4 calculates how parts of the shell slow down as they sweep up denser gas. Overlapping folds appear as bright arcs in projection.",
+      "The clump distribution is hypothetical. The model divides a thin shell into sectors with no lateral pressure. Observations cannot resolve these individual arcs."
     ]
   },
   {
@@ -130,22 +131,79 @@ const scenes = [
     "skill": "Black Holes · V6"
   },
   {
-    "id": "remnant",
-    "skill": "Transients · V3",
-    "seconds": 14,
+    "id": "merger9",
+    "skill": "Cinematic · V9",
+    "seconds": 15,
     "pt": [
-      "Depois da supernova",
-      "Por que o choque brilha em arcos?",
-      "Um remanescente em rádio e raios X",
-      "Compare a linha superior da V2 com a inferior da V3. A frente de choque tem o mesmo raio nas duas. Na V3, o ângulo do campo magnético altera a emissão de rádio e os elétrons e prótons têm temperaturas distintas.",
-      "Este ensaio do laboratório parte de uma expansão esférica idealizada. As cores indicam intensidade em bandas diferentes."
+      "Caudas de maré",
+      "O que estica os braços das galáxias?",
+      "Duas galáxias com razão de massas de 0,86",
+      "Observe as caudas de estrelas que se formam durante a passagem. A atração gravitacional varia entre o lado próximo e o distante de cada disco. A V9 refina a malha onde a poeira se concentra.",
+      "O par é hipotético. A dinâmica usa unidades adimensionais e as cores ilustram o efeito da poeira sobre a luz."
     ],
     "en": [
-      "Supernova remnant",
-      "Why does the shock glow in arcs?",
-      "Radio and X-ray views of a remnant",
-      "Compare V2 on top with V3 below. Both have the same shock radius. In V3 the magnetic field angle changes radio emission, while electrons and protons have different temperatures. The right column combines the two bands.",
-      "This lab experiment uses an idealised spherical expansion. Colours indicate intensity in different bands."
+      "Tidal tails",
+      "What stretches the spiral arms?",
+      "Two galaxies with a mass ratio of 0.86",
+      "Watch the stellar tails form during the close pass. The near and far sides of each disk feel different gravitational pulls. V9 refines the grid where dust concentrates.",
+      "The pair is hypothetical. The dynamics use dimensionless units and the colours illustrate how dust affects the light."
+    ]
+  },
+  {
+    "id": "infrared10",
+    "skill": "Cinematic · V10",
+    "seconds": 15,
+    "pt": [
+      "Poeira no infravermelho",
+      "O que a poeira faz com a luz?",
+      "A fusão da V10 em falsa cor",
+      "A poeira absorve luz e volta a emitir no infravermelho. Compare este filme com o da mesma fusão em luz visível. A câmera e o relógio acompanham o mesmo encontro.",
+      "O modelo agrupa a emissão em bandas. A cor atribuída a cada faixa permite ver diferenças que o olho humano não perceberia."
+    ],
+    "en": [
+      "Infrared dust",
+      "Where does absorbed light go?",
+      "The V10 encounter in false colour",
+      "Dust absorbs light and emits in the infrared. Compare this film with the visible view of the same merger. The camera and timeline follow the same encounter.",
+      "The model groups emission into bands. Assigned colours reveal differences that human eyes would miss."
+    ]
+  },
+  {
+    "id": "bands",
+    "skill": "Transients · V3",
+    "seconds": 8,
+    "pt": [
+      "Uma explosão em quatro bandas",
+      "Como muda a luz da supernova?",
+      "Tipo IIn inspirado em SN 2010jl",
+      "Compare as colunas da esquerda para a direita. Elas mostram ultravioleta, luz visível e duas bandas do infravermelho próximo. A linha central calcula como a luz atravessa o gás em instantes diferentes.",
+      "A primeira linha usa a V2 como referência. A última acrescenta filamentos ilustrativos. As cores são atribuídas e a exposição e a escala mudam ao longo do filme."
+    ],
+    "en": [
+      "Four views of an explosion",
+      "How does the light change across bands?",
+      "Type IIn inspired by SN 2010jl",
+      "Read the columns left to right for ultraviolet, visible light and two near-infrared bands. The middle row models light passing through the gas at different times.",
+      "The top row shows V2 for comparison. The bottom row adds illustrative filaments. Colours are assigned, and the exposure and scale vary over time."
+    ]
+  },
+  {
+    "id": "filters",
+    "skill": "Transients · V4",
+    "seconds": 8,
+    "pt": [
+      "Uma casca em quatro cores",
+      "Os arcos mudam com o filtro?",
+      "F275W, V, J e Ks",
+      "Siga uma coluna de cima para baixo. A primeira linha mostra o transporte da luz na V3. A segunda acrescenta textura. Na última, a V4 calcula a forma da casca em um vento irregular. Da esquerda para a direita, passamos do ultravioleta ao infravermelho próximo.",
+      "As cores identificam os filtros. A exposição varia ao longo do filme. Compare formas, não o brilho absoluto."
+    ],
+    "en": [
+      "One shell in four colours",
+      "Do the arcs change with the filter?",
+      "F275W, V, J and Ks",
+      "Follow one column down. The top row shows light transport in V3. The middle row adds texture. The bottom row shows V4 calculating the shell’s shape in a clumpy wind. From left to right the filters run from ultraviolet to near infrared.",
+      "Each filter has an assigned colour. Exposure varies over time. Use these images to compare shapes, not absolute brightness."
     ]
   },
   {
@@ -168,22 +226,117 @@ const scenes = [
     ]
   },
   {
-    "id": "io",
-    "skill": "Volcanoes · V4",
-    "seconds": 4,
+    "id": "remnant",
+    "skill": "Transients · V3",
+    "seconds": 14,
     "pt": [
-      "Lava em Io",
-      "Onde caem as gotas de lava?",
-      "Uma erupção sob a gravidade de Io",
-      "Siga os fragmentos que deixam a fissura e voltam ao solo. A simulação acompanha o volume e a queda do material enquanto Júpiter aparece ao fundo.",
-      "O terreno e a fissura são sintéticos. A cena explora uma erupção possível em Io."
+      "Depois da supernova",
+      "Por que o choque brilha em arcos?",
+      "Um remanescente em rádio e raios X",
+      "Compare a linha superior da V2 com a inferior da V3. A frente de choque tem o mesmo raio nas duas. Na V3, o ângulo do campo magnético altera a emissão de rádio e os elétrons e prótons têm temperaturas distintas.",
+      "Este ensaio do laboratório parte de uma expansão esférica idealizada. As cores indicam intensidade em bandas diferentes."
     ],
     "en": [
-      "Lava on Io",
-      "Where does the lava fall?",
-      "An eruption under Io’s gravity",
-      "Follow the fragments as they rise from the fissure and fall back to the ground. The simulation tracks their volume and descent with Jupiter in the background.",
-      "The terrain and fissure are synthetic. The scene explores one possible eruption on Io."
+      "Supernova remnant",
+      "Why does the shock glow in arcs?",
+      "Radio and X-ray views of a remnant",
+      "Compare V2 on top with V3 below. Both have the same shock radius. In V3 the magnetic field angle changes radio emission, while electrons and protons have different temperatures. The right column combines the two bands.",
+      "This lab experiment uses an idealised spherical expansion. Colours indicate intensity in different bands."
+    ]
+  },
+  {
+    "id": "io7",
+    "skill": "Volcanoes · V7",
+    "seconds": 6,
+    "pt": [
+      "Fontes de lava em Io",
+      "Para onde vão as gotas?",
+      "Gravidade de 1,796 m/s²",
+      "Acompanhe os dois jatos contra o céu escuro. As gotas que retornam ao lago perturbam a superfície e lançam novos respingos. A V7 acompanha o volume de lava que sai e volta.",
+      "O cenário é hipotético. A cor das cristas sugere depósitos de enxofre, mas não determina sua composição."
+    ],
+    "en": [
+      "Lava fountains on Io",
+      "Where do the droplets land?",
+      "Gravity of 1.796 m/s²",
+      "Track the two jets against the dark sky. Drops falling into the lake disturb the surface and send up more spray. V7 tracks the volume of lava leaving and returning to the lake.",
+      "The setting is hypothetical. Ridge colours suggest sulphur deposits but cannot establish their composition."
+    ]
+  },
+  {
+    "id": "comet",
+    "skill": "Comets · V2",
+    "seconds": 5,
+    "pt": [
+      "Duas caudas de um cometa",
+      "Por que as caudas se separam?",
+      "Um pulso de vento solar",
+      "Observe a faixa azul de plasma e o leque de poeira. O vento solar perturba o gás ionizado. Os grãos seguem trajetórias que dependem da gravidade e da pressão da luz.",
+      "A V2 calcula o plasma em um plano. As cores são ilustrativas. Nos testes com os cometas Erasmus e Halley, a largura da cauda e a intensidade do campo magnético ficaram acima dos valores observados, respectivamente."
+    ],
+    "en": [
+      "Two comet tails",
+      "Why do the tails diverge?",
+      "A pulse of solar wind",
+      "Follow the blue plasma trail and the fan of dust. The solar wind disturbs ionised gas. Gravity and radiation pressure shape the paths of the dust grains.",
+      "V2 models plasma in a plane. Colours are illustrative. The model overestimated the tail width for comet Erasmus and the magnetic field strength for Halley."
+    ]
+  },
+  {
+    "id": "tower",
+    "skill": "Planets · V8",
+    "seconds": 12,
+    "pt": [
+      "Nuvens sobre Bornéu",
+      "O que faz a nuvem crescer?",
+      "Convecção com perfil atmosférico do ERA5",
+      "Acompanhe a borda iluminada da nuvem. Parcelas de ar úmido sobem, esfriam e formam gotículas. Nove pulsos de aquecimento alimentam a coluna do modelo.",
+      "Os pulsos foram escolhidos para o ensaio. A animação explora um mecanismo e não prevê a chuva em Bornéu."
+    ],
+    "en": [
+      "Clouds over Borneo",
+      "What makes the cloud grow?",
+      "Convection using an ERA5 atmospheric profile",
+      "Watch the sunlit edge of the cloud. Moist air parcels rise, cool and form droplets. Nine heating pulses feed the model column.",
+      "The pulses are experimental inputs. The animation explores a mechanism and cannot forecast rain over Borneo."
+    ]
+  },
+  {
+    "id": "lunar",
+    "skill": "Planets · V6",
+    "seconds": 33,
+    "pt": [
+      "Impacto na Lua",
+      "Como se desfaz um asteroide?",
+      "Diâmetro de 20 m · Velocidade de 3,377 km/s",
+      "A câmera acompanha a aproximação, desacelera para mostrar a ruptura e se afasta para seguir o material ejetado. O contato ocorre aos 13,9 s do filme. O último quadro representa 78 s após o impacto.",
+      "O corpo é hipotético. A vista orbital usa mapas lunares da NASA. O terreno de perto é sintético. A escala de tempo varia."
+    ],
+    "en": [
+      "Lunar impact",
+      "How does an asteroid break apart?",
+      "20 m diameter · Speed of 3.377 km/s",
+      "The camera follows the approach, slows to show breakup and pulls back to track ejecta. Contact occurs 13.9 seconds into the film. The last frame represents 78 seconds after impact.",
+      "The object is hypothetical. The orbital view uses NASA lunar maps. The close-up terrain is synthetic. Time scaling varies."
+    ]
+  },
+  {
+    "id": "crater",
+    "skill": "Planets · V5 / V6",
+    "seconds": 22,
+    "pt": [
+      "Ruptura em detalhe",
+      "Por que aparecem mais fragmentos?",
+      "Duas versões na mesma escala de tempo",
+      "Compare V5 à esquerda e V6 à direita. A nova versão acompanha o choque por 50 milissegundos. Com o tempo adicional, mais material se solta do projétil.",
+      "A proporção depende do critério de separação e da duração. Aos mesmos 20 ms a fração livre cai de 18,64% para 17,87%."
+    ],
+    "en": [
+      "Breakup in detail",
+      "Why are there more fragments?",
+      "Two versions at matching times",
+      "Compare V5 on the left and V6 on the right. The newer version follows the shock for 50 milliseconds. More material detaches from the projectile over the extra time.",
+      "The fraction depends on the separation criterion and duration. At the same 20 ms mark the free fraction falls from 18.64% to 17.87%."
     ]
   },
   {
@@ -339,6 +492,44 @@ const scenes = [
     ]
   },
   {
+    "id": "ejecta",
+    "skill": "Transients · V2",
+    "seconds": 8,
+    "pt": [
+      "Ejeção de uma II-P",
+      "Como se expandem as camadas da estrela?",
+      "Gás em uma malha de 72 × 72 × 72 células",
+      "Siga a borda externa do material ejetado. A câmera recua à medida que a nuvem cresce e o relógio acelera. A V2 calcula a evolução do gás em três dimensões e aproxima a emissão de luz.",
+      "O filme começa após a explosão. A cor e a exposição são ilustrativas. O tamanho na tela não mede o raio físico."
+    ],
+    "en": [
+      "Type II-P ejecta",
+      "How do the stellar layers expand?",
+      "Gas on a 72 × 72 × 72 grid",
+      "Follow the outer edge of the ejecta. The camera pulls back as the cloud grows and time speeds up. V2 evolves the gas in three dimensions and approximates light emission.",
+      "The film starts after the explosion. Colour and exposure are illustrative. Apparent size on screen cannot measure the physical radius."
+    ]
+  },
+  {
+    "id": "io",
+    "skill": "Volcanoes · V4",
+    "seconds": 4,
+    "pt": [
+      "Lava em Io",
+      "Onde caem as gotas de lava?",
+      "Uma erupção sob a gravidade de Io",
+      "Siga os fragmentos que deixam a fissura e voltam ao solo. A simulação acompanha o volume e a queda do material enquanto Júpiter aparece ao fundo.",
+      "O terreno e a fissura são sintéticos. A cena explora uma erupção possível em Io."
+    ],
+    "en": [
+      "Lava on Io",
+      "Where does the lava fall?",
+      "An eruption under Io’s gravity",
+      "Follow the fragments as they rise from the fissure and fall back to the ground. The simulation tracks their volume and descent with Jupiter in the background.",
+      "The terrain and fissure are synthetic. The scene explores one possible eruption on Io."
+    ]
+  },
+  {
     "id": "sn",
     "seconds": 6,
     "pt": [
@@ -362,7 +553,7 @@ const url = new URL(location.href);
 const preferred = url.searchParams.get('lang');
 let lang = ['pt','en'].includes(preferred) ? preferred : navigator.language.startsWith('pt') ? 'pt' : 'en';
 const request = url.searchParams.get('scene');
-const active = request === 'merger' ? 'merger9' : request;
+const active = request === 'merger' ? 'merger10' : request;
 let index = Math.max(0, scenes.findIndex(s => s.id === active));
 const labels = [...document.querySelectorAll('[data-t]')].map(el => [el, el.textContent]);
 const player = $('#hero'), film = $('#film'), dialog = $('dialog');
@@ -371,7 +562,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=13" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=14" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;
@@ -438,19 +629,40 @@ player.ontimeupdate=()=>$('#progress').style.transform='scaleX('+(player.current
 document.addEventListener('visibilitychange',preview);
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;preview()}).observe(player);
 reduced.addEventListener('change',()=>{playing=!reduced.matches;preview()});
-$('#watch').onclick=openFilm;
-function openFilm(){
+$('#watch').onclick=()=>openFilm();
+const views = {
+  merger10:['infrared10','Ver no infravermelho','Switch to infrared'],
+  infrared10:['merger10','Ver em luz visível','Switch to visible light'],
+  clumps:['filters','Ver os quatro filtros','See all four filters'],
+  filters:['clumps','Ver os arcos em detalhe','See the arcs up close']
+};
+const switchView = $('#switchView');
+switchView.onclick = () => {
+  const next = views[scenes[index].id][0];
+  const time = film.currentTime, resume = !film.paused;
+  select(scenes.findIndex(scene => scene.id === next));
+  openFilm(time, resume);
+};
+function openFilm(offset = 0, resume = true){
+  const view = views[scenes[index].id];
+  switchView.hidden = !view;
+  if (view) switchView.textContent = view[lang === 'pt' ? 1 : 2] +
+    (lang === 'pt' ? ' no mesmo instante' : ' at the same time');
   const info=scenes[index][lang];
   player.pause();
   $('#modalTitle').textContent=info[0]+' · '+info[2];
   $('#desc').textContent=info[3]+' '+info[4];
   film.poster=player.poster;
+  film.preload='auto';
+  film.onloadedmetadata = () => {
+    if(offset) film.currentTime = Math.min(offset,film.duration-0.04);
+  };
   film.src=player.src;
   $('#source').href=player.src;
   if(!dialog.open) dialog.showModal();
   dialog.scrollTop=0;
   film.setAttribute('aria-label',info[0]);
-  film.play().catch(()=>{});
+  if(resume) film.play().catch(()=>{});
 };
 function step(delta){
   select(index+delta);
@@ -460,7 +672,7 @@ $('#before').onclick=()=>step(-1);
 $('#after').onclick=()=>step(1);
 $('#exit').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
-dialog.onclose=()=>{film.pause();film.removeAttribute('src');film.load();preview()};
+dialog.onclose=()=>{film.onloadedmetadata=null;film.pause();film.removeAttribute('src');film.load();preview()};
 for(let i=0;i<24;i++) $('.scale').append(document.createElement('i'));
 const sky=$('canvas'), ctx=sky.getContext('2d');
 sky.width=1800;sky.height=1050;

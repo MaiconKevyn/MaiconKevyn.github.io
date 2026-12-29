@@ -55,7 +55,7 @@ h2{font-size:clamp(30px,3.2vw,50px);letter-spacing:-.019em;line-height:1.09;font
 #prev svg{transform:rotate(180deg)}
 .strip{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:26px clamp(10px,1.4vw,23px)}
 .film{align-self:start;text-align:left;min-width:0}
-.film img{display:block;position:absolute;width:400%;height:500%;max-width:none}
+.film img{display:block;position:absolute;width:400%;height:700%;max-width:none}
 .film .pic{aspect-ratio:16/9;display:block;transition:filter .2s;position:relative;overflow:hidden;border-radius:12px;background:#000}
 .film .pic:after{content:"";position:absolute;inset:0;border:1px solid #ffffff25;border-radius:inherit}
 .film[aria-pressed=true] .pic:after{border:2px solid var(--gold)}
@@ -140,3 +140,6 @@ dialog video{max-height:min(60vh,740px)}
 .caption{background:#050509bb;border-radius:28px;padding:6px 13px 6px 6px}
 @media(max-width:760px){.caption{padding:3px 0;background:transparent}}
 @media(min-width:761px) and (max-width:980px){.hero.chart .actions{flex-wrap:wrap;max-width:35vw}}
+#switchView{font-size:15px;border-radius:24px;padding:8px 15px;color:var(--gold);background:#282431;line-height:1.35;margin-bottom:10px}
+#switchView:hover{background:#393343}
+#switchView[hidden]{display:none}
