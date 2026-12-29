@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AstroKelvin Studio · Kevyn em Kelvin</title>
+<meta name="description" content="Assista a cinco simulações astronômicas e conheça os modelos físicos por trás de cada cena. Explore five astrophysics simulations and their physical assumptions.">
+<meta property="og:title" content="AstroKelvin Studio · Kevyn em Kelvin">
+<meta property="og:description" content="De um disco de acreção a um encontro de galáxias. Five simulated views of the universe.">
+<meta property="og:image" content="https://maiconkevyn.github.io/astrokelvin-studio/media/kerr.jpg">
+<meta name="theme-color" content="#05050b">
+<link rel="icon" href="media/k.webp">
+<link rel="preload" href="media/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="studio.css">
+<script defer src="studio.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<div class="sky"><canvas aria-hidden="true"></canvas></div>
+<header class="wrap">
+<a href="#top" class="brand"><img src="media/k.webp" alt="" width="44" height="44"><span>Kevyn em Kelvin</span></a>
+<nav><a href="#gallery" data-t="gallery">Simulações</a><a href="#model" data-t="model">Modelo físico</a><a href="#credits" data-t="credits">Créditos</a></nav>
+<div class="languages"><button lang="pt-BR" title="Português" id="pt">PT</button><span>/</span><button lang="en" title="English" id="en">EN</button></div>
+<a href="https://github.com/MaiconKevyn" class="github">GitHub <svg><use href="#up"/></svg></a>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="title">
+<div class="stage">
+<video id="hero" playsinline muted loop preload="metadata" poster="media/kerr.jpg" src="media/kerr.mp4" aria-hidden="true"></video>
+</div>
+<div class="intro">
+<div class="eyebrow"><i></i><span data-t="eyebrow">Laboratório de astrofísica</span></div>
+<h1 id="title">AstroKelvin<br><span>Studio</span></h1>
+<p data-t="intro">Um plugin para o Codex que transforma modelos físicos e dados astronômicos em animações.</p>
+<div class="actions"><button id="watch"><svg><use href="#play"/></svg><span data-t="watch">Ver simulação</span></button>
+<a href="#model"><span data-t="how">Como funciona</span> <svg><use href="#arrow"/></svg></a></div>
+</div>
+<div class="caption">
+<button id="toggle"><svg><use href="#play"/></svg></button>
+<div><span id="clipNo">01 / 05</span><strong id="caption">Disco de acreção</strong></div>
+<div class="position"><div id="progress"></div></div>
+</div>
+</section>
+<section class="wrap gallery" id="gallery" aria-labelledby="films">
+<div class="bar"><h2 id="films" data-t="gallery">Simulações</h2><span>05</span>
+<div class="arrows"><button id="prev"><svg><use href="#arrow"/></svg></button><button id="next"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="strip"></div>
+<noscript><p><a href="media/kerr.mp4">Kerr</a> · <a href="media/merger.mp4">Galaxies</a> · <a href="media/sn.mp4">Ia / II-P</a> · <a href="media/earth.mp4">Earth</a> · <a href="media/rings.mp4">Saturn</a></p></noscript>
+</section>
+<section class="wrap story" id="model">
+<div><div class="eyebrow"><i></i><span data-t="model">Modelo físico</span></div>
+<h2 id="question"></h2><a id="direct" class="textlink" href="media/kerr.mp4"><span data-t="file">Abrir MP4</span> <svg><use href="#up"/></svg></a></div>
+<div aria-live="polite"><h3 id="metric"></h3><p id="explain"></p><h3 data-t="limit">Limites da cena</h3><p id="limits"></p></div>
+</section>
+<section class="wrap story science">
+<div><div class="eyebrow"><i></i>AstroKelvin Studio</div><h2 data-t="proof">O que os dados confirmam?</h2></div>
+<div><p data-t="stats">Nas supernovas, comparamos o brilho previsto com o trecho final da curva de luz de cada evento. O controle repete a última magnitude conhecida.</p>
+<div class="scale" aria-hidden="true"></div><h3 data-t="result">12 de 24 cenários</h3>
+<p data-t="compare">O modelo teve erro absoluto médio menor em metade dos cenários. Para as duas supernovas desta galeria, o controle venceu. O teste mede o brilho, sem validar a textura da explosão.</p>
+<p class="notice" data-t="access">Esta prévia pública reúne cinco filmes. O plugin com 11 skills e os conjuntos de dados permanecem privados.</p></div>
+</section>
+<section class="wrap sources" id="credits"><h2 data-t="credits">Créditos</h2>
+<p data-t="original">Simulações de Kevyn em Kelvin. As instituições citadas são fontes de dados e não endossam o projeto.</p>
+<p><span data-t="textures">Nuvens da Terra, Saturno e anéis adaptados de</span> <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><span data-t="changes">. Alteramos a projeção, a iluminação, as cores, a opacidade e o movimento.</span></p>
+<p>NASA Earth Observatory · <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/">Blue Marble</a> / <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · <a href="https://ssd.jpl.nasa.gov/horizons/">JPL Horizons</a> · <a href="https://naif.jpl.nasa.gov/naif/rules.html">NAIF SPICE</a> · <a href="https://doi.org/10.3847/1538-4357/835/1/64">Open Supernova Catalog</a> · <a href="https://arxiv.org/abs/1312.5446">Planck XVII</a> · <a href="media/OFL.txt">Nunito OFL 1.1</a></p>
+<a class="textlink" href="https://github.com/MaiconKevyn/MaiconKevyn.github.io/blob/main/astrokelvin-studio/CREDITS.md"><span data-t="sources">Fontes e licenças por cena</span> <svg><use href="#up"/></svg></a>
+</section>
+</main>
+<footer class="wrap"><span>© Kevyn em Kelvin</span><a href="#top" data-t="back">Voltar ao início ↑</a></footer>
+<dialog aria-labelledby="modalTitle">
+<div><strong id="modalTitle"></strong><button id="exit"><svg><use href="#close"/></svg></button></div>
+<video id="film" controls playsinline muted preload="none"></video><p id="desc"></p>
+</dialog>
+</body>
+</html>
