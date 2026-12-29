@@ -16,22 +16,22 @@ const english = {
 };
 const scenes = [
   {
-    "id": "collision",
-    "skill": "Black Holes · V12",
+    "id": "binary13",
+    "skill": "Black Holes · V13",
     "seconds": 13,
     "pt": [
-      "Colisão frontal",
-      "Quando surge um horizonte comum?",
-      "Dois buracos negros sem rotação",
-      "Acompanhe o plasma entre os dois centros. No primeiro corte com um horizonte aparente comum, o relógio da simulação marca 4,1 M. As massas iniciais são iguais.",
-      "As cores representam o plasma em um corte pelo eixo de simetria. O instante depende das coordenadas e da resolução. Uma câmera distante veria outra imagem."
+      "Fusão orbital",
+      "O que faz o plasma girar?",
+      "Dois buracos negros com momentos tangenciais opostos",
+      "Observe como a emissão do plasma gira e se reorganiza durante a aproximação. A V13 calcula a dinâmica em três dimensões. A primeira superfície marginalmente aprisionada comum foi detectada em 10 M no tempo da simulação.",
+      "A câmera usa um único instante do gás por quadro para aproximar a propagação da luz. As cores e os filamentos são ilustrativos. Uma malha mais grossa deslocou a detecção para 10,5 M."
     ],
     "en": [
-      "Head-on collision",
-      "When does a common horizon appear?",
-      "Two black holes with zero spin",
-      "Follow the plasma between the two centres. The first snapshot with a common apparent horizon occurs at a simulation time of 4.1 M. Both holes start with equal masses.",
-      "Colours encode plasma on a slice through the symmetry axis. Timing depends on coordinates and resolution. A distant camera would see a different image."
+      "Orbiting black holes",
+      "What makes the plasma swirl?",
+      "Opposite tangential momenta",
+      "Watch the glow of the plasma twist as the black holes approach. V13 evolves the system in three dimensions. The first common marginally trapped surface was detected at a coordinate time of 10 M.",
+      "Light propagation is approximated using a single snapshot per frame. Colours and filaments are illustrative. On a coarser grid, the first detection shifted to 10.5 M."
     ]
   },
   {
@@ -54,22 +54,22 @@ const scenes = [
     ]
   },
   {
-    "id": "remnant",
+    "id": "bands",
     "skill": "Transients · V3",
-    "seconds": 14,
+    "seconds": 8,
     "pt": [
-      "Depois da supernova",
-      "Por que o choque brilha em arcos?",
-      "Um remanescente em rádio e raios X",
-      "Compare a linha superior da V2 com a inferior da V3. A frente de choque tem o mesmo raio nas duas. Na V3, o ângulo do campo magnético altera a emissão de rádio e os elétrons e prótons têm temperaturas distintas.",
-      "Este ensaio do laboratório parte de uma expansão esférica idealizada. As cores indicam intensidade em bandas diferentes."
+      "Uma explosão em quatro bandas",
+      "Como muda a luz da supernova?",
+      "Tipo IIn inspirado em SN 2010jl",
+      "Compare as colunas da esquerda para a direita. Elas mostram ultravioleta, luz visível e duas bandas do infravermelho próximo. A linha central calcula como a luz atravessa o gás em instantes diferentes.",
+      "A primeira linha usa a V2 como referência. A última acrescenta filamentos ilustrativos. As cores são atribuídas e a exposição e a escala mudam ao longo do filme."
     ],
     "en": [
-      "Supernova remnant",
-      "Why does the shock glow in arcs?",
-      "Radio and X-ray views of a remnant",
-      "Compare V2 on top with V3 below. Both have the same shock radius. In V3 the magnetic field angle changes radio emission, while electrons and protons have different temperatures. The right column combines the two bands.",
-      "This lab experiment uses an idealised spherical expansion. Colours indicate intensity in different bands."
+      "Four views of an explosion",
+      "How does the light change across bands?",
+      "Type IIn inspired by SN 2010jl",
+      "Read the columns left to right for ultraviolet, visible light and two near-infrared bands. The middle row models light passing through the gas at different times.",
+      "The top row shows V2 for comparison. The bottom row adds illustrative filaments. Colours are assigned, and the exposure and scale vary over time."
     ]
   },
   {
@@ -92,6 +92,25 @@ const scenes = [
     "skill": "Planets · V2"
   },
   {
+    "id": "collision",
+    "skill": "Black Holes · V12",
+    "seconds": 13,
+    "pt": [
+      "Colisão frontal",
+      "Quando surge um horizonte comum?",
+      "Dois buracos negros sem rotação",
+      "Acompanhe o plasma entre os dois centros. No primeiro corte com um horizonte aparente comum, o relógio da simulação marca 4,1 M. As massas iniciais são iguais.",
+      "As cores representam o plasma em um corte pelo eixo de simetria. O instante depende das coordenadas e da resolução. Uma câmera distante veria outra imagem."
+    ],
+    "en": [
+      "Head-on collision",
+      "When does a common horizon appear?",
+      "Two black holes with zero spin",
+      "Follow the plasma between the two centres. The first snapshot with a common apparent horizon occurs at a simulation time of 4.1 M. Both holes start with equal masses.",
+      "Colours encode plasma on a slice through the symmetry axis. Timing depends on coordinates and resolution. A distant camera would see a different image."
+    ]
+  },
+  {
     "id": "kerr",
     "seconds": 5,
     "pt": [
@@ -111,22 +130,41 @@ const scenes = [
     "skill": "Black Holes · V6"
   },
   {
-    "id": "bands",
+    "id": "remnant",
+    "skill": "Transients · V3",
+    "seconds": 14,
+    "pt": [
+      "Depois da supernova",
+      "Por que o choque brilha em arcos?",
+      "Um remanescente em rádio e raios X",
+      "Compare a linha superior da V2 com a inferior da V3. A frente de choque tem o mesmo raio nas duas. Na V3, o ângulo do campo magnético altera a emissão de rádio e os elétrons e prótons têm temperaturas distintas.",
+      "Este ensaio do laboratório parte de uma expansão esférica idealizada. As cores indicam intensidade em bandas diferentes."
+    ],
+    "en": [
+      "Supernova remnant",
+      "Why does the shock glow in arcs?",
+      "Radio and X-ray views of a remnant",
+      "Compare V2 on top with V3 below. Both have the same shock radius. In V3 the magnetic field angle changes radio emission, while electrons and protons have different temperatures. The right column combines the two bands.",
+      "This lab experiment uses an idealised spherical expansion. Colours indicate intensity in different bands."
+    ]
+  },
+  {
+    "id": "dust",
     "skill": "Transients · V3",
     "seconds": 8,
     "pt": [
-      "Uma explosão em quatro bandas",
-      "Como muda a luz da supernova?",
-      "Tipo IIn inspirado em SN 2010jl",
-      "Compare as colunas da esquerda para a direita. Elas mostram ultravioleta, luz visível e duas bandas do infravermelho próximo. A linha central calcula como a luz atravessa o gás em instantes diferentes.",
-      "A primeira linha usa a V2 como referência. A última acrescenta filamentos ilustrativos. As cores são atribuídas e a exposição e a escala mudam ao longo do filme."
+      "O eco da poeira",
+      "Por que o infravermelho chega depois?",
+      "Um cinturão de poeira ao redor de SN 2010jl",
+      "A luz da explosão aquece a poeira, que volta a emitir no infravermelho. Compare a luz direta com a curva combinada na banda Ks. O caminho mais longo atrasa o eco.",
+      "O intervalo de 23 a 93 dias depende da geometria escolhida. A posição do cinturão é uma hipótese do modelo."
     ],
     "en": [
-      "Four views of an explosion",
-      "How does the light change across bands?",
-      "Type IIn inspired by SN 2010jl",
-      "Read the columns left to right for ultraviolet, visible light and two near-infrared bands. The middle row models light passing through the gas at different times.",
-      "The top row shows V2 for comparison. The bottom row adds illustrative filaments. Colours are assigned, and the exposure and scale vary over time."
+      "An infrared echo",
+      "Why does the infrared signal arrive later?",
+      "A dust belt around SN 2010jl",
+      "Light from the explosion heats the dust, which radiates in the infrared. Compare direct light with the combined curve in the Ks band. The longer path delays the echo.",
+      "The delay of 23 to 93 days depends on the chosen geometry. The dust belt’s position is a model assumption."
     ]
   },
   {
@@ -333,7 +371,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/'+id+'.jpg"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=13" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;
@@ -359,7 +397,7 @@ function show(){
     b.setAttribute('aria-pressed',i===index);
   });
   $('.hero').dataset.scene = scene.id;
-  $('.hero').classList.toggle('chart', !['collision','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
+  $('.hero').classList.toggle('chart', !['binary13','collision','merger10','infrared10','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
   $('#caption').title=scene.skill;
   ['caption','question','metric','explain','limits'].forEach((id,i)=>$('#'+id).textContent=info[i]);
   $('#clipNo').textContent = String(index+1).padStart(2,'0')+' / '+scenes.length;
@@ -411,6 +449,7 @@ function openFilm(){
   $('#source').href=player.src;
   if(!dialog.open) dialog.showModal();
   dialog.scrollTop=0;
+  film.setAttribute('aria-label',info[0]);
   film.play().catch(()=>{});
 };
 function step(delta){

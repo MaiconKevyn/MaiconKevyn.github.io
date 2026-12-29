@@ -6,10 +6,10 @@ Veja as 12 skills de Kevyn em Kelvin em ação. Selecione uma animação para ab
 
 Explore all 12 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Lab experiments may be ahead of the private plugin release.
 
-| Black Holes · V12 | Transients · V3 | Cinematic · V9 |
+| Black Holes · V13 | Transients · V3 | Cinematic · V9 |
 |:---:|:---:|:---:|
-| [![Colisão frontal](media/collision.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=collision) | [![Uma explosão em quatro bandas](media/bands.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bands) | [![Fusão de galáxias](media/merger9.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger9) |
-| [Colisão frontal](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=collision) | [Uma explosão em quatro bandas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bands) | [Fusão de galáxias](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger9) |
+| [![Fusão orbital](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [![Uma explosão em quatro bandas](media/bands.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bands) | [![Fusão de galáxias](media/merger9.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger9) |
+| [Fusão orbital](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [Uma explosão em quatro bandas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bands) | [Fusão de galáxias](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger9) |
 
 | Planets · V2 | Volcanoes · V4 | Stars |
 |:---:|:---:|:---:|
@@ -28,10 +28,10 @@ Explore all 12 skills by Kevyn em Kelvin. Select an animation for the full film,
 
 ## English
 
-| Black Holes · V12 | Transients · V3 | Cinematic · V9 |
+| Black Holes · V13 | Transients · V3 | Cinematic · V9 |
 |:---:|:---:|:---:|
-| [![Head-on collision](media/collision.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=collision) | [![Four views of an explosion](media/bands.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bands) | [![Galaxy merger](media/merger9.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger9) |
-| [Head-on collision](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=collision) | [Four views of an explosion](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bands) | [Galaxy merger](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger9) |
+| [![Orbiting black holes](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [![Four views of an explosion](media/bands.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bands) | [![Galaxy merger](media/merger9.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger9) |
+| [Orbiting black holes](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [Four views of an explosion](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bands) | [Galaxy merger](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger9) |
 
 | Planets · V2 | Volcanoes · V4 | Stars |
 |:---:|:---:|:---:|
