@@ -1,59 +1,331 @@
 const $ = s => document.querySelector(s);
 const english = {
+  before:'Previous', after:'Next',
   gallery:'Simulations', model:'Physics', credits:'Credits', eyebrow:'Astrophysics lab',
-  intro:'A Codex plugin that turns physical models and astronomical data into animations.',
+  intro:'Explore the Codex plugin’s 12 simulation skills, from planetary orbits to colliding black holes.',
   watch:'Watch simulation',how:'How it works',limit:'What the model leaves out',file:'Open MP4',
   proof:'What do the data confirm?',
-  stats:'We compared predicted brightness with the final stretch of each supernova light curve. Our baseline simply repeats the last magnitude available at calibration.',
-  result:'12 out of 24 scenarios',
-  compare:'The model achieved a lower mean absolute error in half the scenarios. The baseline did better for both events shown here. This test evaluates brightness alone. It cannot verify the detailed shape of the explosion.',
-  access:'This public preview includes five films. The 11-skill plugin and the bundled datasets remain private.',
+  stats:'We held back the final part of each supernova light curve and compared V2 with a baseline that repeats the last known magnitude.',
+  result:'13 of 24 scenarios',
+  compare:'V2 had lower error in those 13 cases. Across all 285 held-out measurements, the baseline did better at 0.829 versus 0.865 mag. This test evaluates V2 brightness. Gas structure and V3 maps need separate tests.',
+  access:'The gallery is public. The plugin and datasets remain private. All films are silent. Some have on-screen text in Portuguese.',
   original:'Simulations by Kevyn em Kelvin. The institutions credited here supplied data and do not endorse this project.',
   textures:'Earth clouds, Saturn and its rings adapted from',
   changes:'. We changed projection, lighting, colour, opacity and motion.',
   sources:'Sources and licences by scene', back:'Back to top ↑'
 };
 const scenes = [
-  {id:'kerr',seconds:5,
-   pt:['Disco de acreção','Por que vemos o outro lado do disco?','Kerr · spin 0,62',
-    'A gravidade desvia os raios de luz. Parte da luz que sai do lado mais distante do disco chega à câmera por cima e por baixo da sombra. Observe como esses arcos mudam quando a câmera sobe.',
-    'O modelo usa um único buraco negro, turbulência magnetohidrodinâmica local e uma estrutura global prescrita. As cores são ilustrativas.'],
-   en:['Accretion disk','Why can we see the far side of the disk?','Kerr · spin 0.62',
-    'Gravity bends light. Some rays from the far side of the disk reach the camera above and below the shadow. Watch the arcs change as the camera rises.',
-    'The model uses one black hole, local magnetohydrodynamic turbulence and a prescribed global disk structure. The colours are illustrative.']},
-  {id:'merger',seconds:15,
-   pt:['Encontro de galáxias','O que estica os braços das galáxias?','Galaxy Merger V8 · razão de massas 0,86',
-    'Em uma passagem próxima, as estrelas de cada galáxia sentem atrações diferentes conforme a distância à outra. As forças de maré alongam os discos e formam caudas. A poeira também muda a luz que chega à câmera.',
-    'A dinâmica usa unidades adimensionais. As luminosidades e cores são ilustrativas. A cena representa um par hipotético.'],
-   en:['Galaxy encounter','What stretches the spiral arms?','Galaxy Merger V8 · mass ratio 0.86',
-    'During a close pass, stars in each galaxy feel a different pull depending on their distance from the other galaxy. Tidal forces stretch the disks into long tails. Dust also changes the light reaching the camera.',
-    'Dynamics use dimensionless units. Colours and luminosities are illustrative. The pair is hypothetical.']},
-  {id:'sn',seconds:6,
-   pt:['Supernovas Ia e II-P','Duas explosões, dois relógios','SN 2011fe · Ia  /  SN 1999em · II-P',
-    'À esquerda, o modelo termonuclear avança até o dia 90. À direita, o modelo de colapso do núcleo chega ao dia 165. A sequência acelera o tempo e mostra como o material ejetado se expande.',
-    'Um modelo de uma zona estima a evolução global. Os filamentos são ilustrativos. As câmeras usam escalas diferentes, então o tamanho na tela não compara os raios físicos.'],
-   en:['Ia and II-P supernovae','Two explosions, two clocks','SN 2011fe · Ia  /  SN 1999em · II-P',
-    'On the left, the thermonuclear model runs to day 90. On the right, the core-collapse model reaches day 165. Time speeds up as the ejected material expands.',
-    'A one-zone model estimates global evolution. Filaments are illustrative. The cameras use different scales, so the apparent sizes cannot be used to compare physical radii.']},
-  {id:'earth',seconds:8,
-   pt:['Terra','Como a atmosfera desenha o limbo?','Terra V2 · 5,8 horas simuladas',
-    'Na borda do planeta, a luz atravessa um caminho maior na atmosfera. A cena combina espalhamento, camadas de nuvens e reflexos do oceano com a geometria solar de 1º de junho de 2017.',
-    'Os ventos são prescritos. Os mapas reúnem observações de épocas distintas. A cena não reconstrói a meteorologia desse dia.'],
-   en:['Earth','What lights up Earth’s limb?','Earth V2 · 5.8 simulated hours',
-    'At the edge of the planet, light travels farther through the atmosphere. The scene combines scattering, layered clouds and ocean reflections with solar geometry for 1 June 2017.',
-    'Winds are prescribed. The maps combine observations from different dates, so this is not a reconstruction of the weather that day.']},
-  {id:'rings',seconds:8,
-   pt:['Anéis de Saturno','Por que um trecho dos anéis escurece?','Saturno · 2,7 horas simuladas',
-    'A luz solar deixa de alcançar uma parte dos anéis quando o planeta se coloca no caminho. Observe também as faixas de sombra que os próprios anéis projetam sobre Saturno.',
-    'O modelo aproxima a profundidade óptica por faixa. Não acompanha as partículas individuais nem os anéis mais difusos.'],
-   en:['Saturn’s rings','Why does part of the ring system go dark?','Saturn · 2.7 simulated hours',
-    'Part of the ring system falls into shadow where Saturn blocks the sunlight. Look for the narrow shadows the rings themselves cast onto the planet.',
-    'The model approximates optical depth by band. It omits individual particles and the faintest rings.']}
+  {
+    "id": "collision",
+    "skill": "Black Holes · V12",
+    "seconds": 13,
+    "pt": [
+      "Colisão frontal",
+      "Quando surge um horizonte comum?",
+      "Dois buracos negros sem rotação",
+      "Acompanhe o plasma entre os dois centros. No primeiro corte com um horizonte aparente comum, o relógio da simulação marca 4,1 M. As massas iniciais são iguais.",
+      "As cores representam o plasma em um corte pelo eixo de simetria. O instante depende das coordenadas e da resolução. Uma câmera distante veria outra imagem."
+    ],
+    "en": [
+      "Head-on collision",
+      "When does a common horizon appear?",
+      "Two black holes with zero spin",
+      "Follow the plasma between the two centres. The first snapshot with a common apparent horizon occurs at a simulation time of 4.1 M. Both holes start with equal masses.",
+      "Colours encode plasma on a slice through the symmetry axis. Timing depends on coordinates and resolution. A distant camera would see a different image."
+    ]
+  },
+  {
+    "id": "merger9",
+    "skill": "Cinematic · V9",
+    "seconds": 15,
+    "pt": [
+      "Fusão de galáxias",
+      "O que estica os braços das galáxias?",
+      "Duas galáxias com razão de massas de 0,86",
+      "Observe as caudas de estrelas que se formam durante a passagem. A atração gravitacional varia entre o lado próximo e o distante de cada disco. A V9 refina a malha onde a poeira se concentra.",
+      "O par é hipotético. A dinâmica usa unidades adimensionais e as cores ilustram o efeito da poeira sobre a luz."
+    ],
+    "en": [
+      "Galaxy merger",
+      "What stretches the spiral arms?",
+      "Two galaxies with a mass ratio of 0.86",
+      "Watch the stellar tails form during the close pass. The near and far sides of each disk feel different gravitational pulls. V9 refines the grid where dust concentrates.",
+      "The pair is hypothetical. The dynamics use dimensionless units and the colours illustrate how dust affects the light."
+    ]
+  },
+  {
+    "id": "remnant",
+    "skill": "Transients · V3",
+    "seconds": 14,
+    "pt": [
+      "Depois da supernova",
+      "Por que o choque brilha em arcos?",
+      "Um remanescente em rádio e raios X",
+      "Compare a linha superior da V2 com a inferior da V3. A frente de choque tem o mesmo raio nas duas. Na V3, o ângulo do campo magnético altera a emissão de rádio e os elétrons e prótons têm temperaturas distintas.",
+      "Este ensaio do laboratório parte de uma expansão esférica idealizada. As cores indicam intensidade em bandas diferentes."
+    ],
+    "en": [
+      "Supernova remnant",
+      "Why does the shock glow in arcs?",
+      "Radio and X-ray views of a remnant",
+      "Compare V2 on top with V3 below. Both have the same shock radius. In V3 the magnetic field angle changes radio emission, while electrons and protons have different temperatures. The right column combines the two bands.",
+      "This lab experiment uses an idealised spherical expansion. Colours indicate intensity in different bands."
+    ]
+  },
+  {
+    "id": "earth",
+    "seconds": 8,
+    "pt": [
+      "Terra",
+      "Como a atmosfera desenha o limbo?",
+      "Terra V2 · 5,8 horas simuladas",
+      "Na borda do planeta, a luz atravessa um caminho maior na atmosfera. A cena combina espalhamento, camadas de nuvens e reflexos do oceano com a geometria solar de 1º de junho de 2017.",
+      "Os ventos são prescritos. Os mapas reúnem observações de épocas distintas. A cena não reconstrói a meteorologia desse dia."
+    ],
+    "en": [
+      "Earth",
+      "What lights up Earth’s limb?",
+      "Earth V2 · 5.8 simulated hours",
+      "At the edge of the planet, light travels farther through the atmosphere. The scene combines scattering, layered clouds and ocean reflections with solar geometry for 1 June 2017.",
+      "Winds are prescribed. The maps combine observations from different dates, so this is not a reconstruction of the weather that day."
+    ],
+    "skill": "Planets · V2"
+  },
+  {
+    "id": "kerr",
+    "seconds": 5,
+    "pt": [
+      "Disco de acreção",
+      "Por que vemos o outro lado do disco?",
+      "Kerr · spin 0,62",
+      "A gravidade desvia os raios de luz. Parte da luz que sai do lado mais distante do disco chega à câmera por cima e por baixo da sombra. Observe como esses arcos mudam quando a câmera sobe.",
+      "O modelo usa um único buraco negro, turbulência magnetohidrodinâmica local e uma estrutura global prescrita. As cores são ilustrativas."
+    ],
+    "en": [
+      "Accretion disk",
+      "Why can we see the far side of the disk?",
+      "Kerr · spin 0.62",
+      "Gravity bends light. Some rays from the far side of the disk reach the camera above and below the shadow. Watch the arcs change as the camera rises.",
+      "The model uses one black hole, local magnetohydrodynamic turbulence and a prescribed global disk structure. The colours are illustrative."
+    ],
+    "skill": "Black Holes · V6"
+  },
+  {
+    "id": "bands",
+    "skill": "Transients · V3",
+    "seconds": 8,
+    "pt": [
+      "Uma explosão em quatro bandas",
+      "Como muda a luz da supernova?",
+      "Tipo IIn inspirado em SN 2010jl",
+      "Compare as colunas da esquerda para a direita. Elas mostram ultravioleta, luz visível e duas bandas do infravermelho próximo. A linha central calcula como a luz atravessa o gás em instantes diferentes.",
+      "A primeira linha usa a V2 como referência. A última acrescenta filamentos ilustrativos. As cores são atribuídas e a exposição e a escala mudam ao longo do filme."
+    ],
+    "en": [
+      "Four views of an explosion",
+      "How does the light change across bands?",
+      "Type IIn inspired by SN 2010jl",
+      "Read the columns left to right for ultraviolet, visible light and two near-infrared bands. The middle row models light passing through the gas at different times.",
+      "The top row shows V2 for comparison. The bottom row adds illustrative filaments. Colours are assigned, and the exposure and scale vary over time."
+    ]
+  },
+  {
+    "id": "io",
+    "skill": "Volcanoes · V4",
+    "seconds": 4,
+    "pt": [
+      "Lava em Io",
+      "Onde caem as gotas de lava?",
+      "Uma erupção sob a gravidade de Io",
+      "Siga os fragmentos que deixam a fissura e voltam ao solo. A simulação acompanha o volume e a queda do material enquanto Júpiter aparece ao fundo.",
+      "O terreno e a fissura são sintéticos. A cena explora uma erupção possível em Io."
+    ],
+    "en": [
+      "Lava on Io",
+      "Where does the lava fall?",
+      "An eruption under Io’s gravity",
+      "Follow the fragments as they rise from the fissure and fall back to the ground. The simulation tracks their volume and descent with Jupiter in the background.",
+      "The terrain and fissure are synthetic. The scene explores one possible eruption on Io."
+    ]
+  },
+  {
+    "id": "rings",
+    "seconds": 8,
+    "pt": [
+      "Anéis de Saturno",
+      "Por que um trecho dos anéis escurece?",
+      "Saturno · 2,7 horas simuladas",
+      "A luz solar deixa de alcançar uma parte dos anéis quando o planeta se coloca no caminho. Observe também as faixas de sombra que os próprios anéis projetam sobre Saturno.",
+      "O modelo aproxima a profundidade óptica por faixa. Não acompanha as partículas individuais nem os anéis mais difusos."
+    ],
+    "en": [
+      "Saturn’s rings",
+      "Why does part of the ring system go dark?",
+      "Saturn · 2.7 simulated hours",
+      "Part of the ring system falls into shadow where Saturn blocks the sunlight. Look for the narrow shadows the rings themselves cast onto the planet.",
+      "The model approximates optical depth by band. It omits individual particles and the faintest rings."
+    ],
+    "skill": "Planets"
+  },
+  {
+    "id": "stars",
+    "skill": "Stars",
+    "seconds": 10,
+    "pt": [
+      "Eclipse estelar",
+      "Por que o centro importa tanto?",
+      "Duas estrelas em órbita",
+      "Pause aos cinco segundos. A estrela menor encobre o centro mais luminoso da companheira. O brilho total cai a 56,01% do valor fora do eclipse, contra 60,89% no cálculo com discos uniformes.",
+      "A órbita e as estrelas são hipotéticas. As curvas isolam o efeito do escurecimento do limbo."
+    ],
+    "en": [
+      "Stellar eclipse",
+      "Why does the centre matter so much?",
+      "Two stars in orbit",
+      "Pause at five seconds. The smaller star covers the brighter centre of its companion. Combined light dips to 56.01% of the out-of-eclipse level, compared with 60.89% for uniform disks.",
+      "These are hypothetical stars and orbits. The two curves isolate the effect of limb darkening."
+    ]
+  },
+  {
+    "id": "halo",
+    "skill": "Galaxies",
+    "seconds": 8,
+    "pt": [
+      "Rotação e matéria escura",
+      "O que muda quando há um halo?",
+      "360 milhões de anos em oito segundos",
+      "As estrelas começam nas mesmas posições. A 18 kpc do centro, a velocidade circular passa de 108 km/s no painel esquerdo para 196 km/s com o halo de matéria escura, à direita.",
+      "As partículas seguem órbitas circulares em potenciais fixos. Não há interação gravitacional entre elas."
+    ],
+    "en": [
+      "Dark matter and rotation",
+      "What changes when we add a halo?",
+      "360 million years in eight seconds",
+      "Stars start at identical positions. At 18 kpc from the centre, circular speed increases from 108 km/s on the left to 196 km/s with the dark matter halo on the right.",
+      "Particles follow circular orbits in fixed potentials. They do not exert gravity on one another."
+    ]
+  },
+  {
+    "id": "orbits",
+    "skill": "Orbits",
+    "seconds": 10,
+    "pt": [
+      "Áreas iguais de Kepler",
+      "Por que o planeta acelera?",
+      "36,53 dias por setor",
+      "Compare o arco curto longe da estrela com o arco longo perto dela. A linha que une os dois corpos varre a mesma área nos dois intervalos, embora a velocidade mude de 15,82 a 56,08 km/s.",
+      "O exemplo usa dois corpos isolados e uma órbita elíptica hipotética."
+    ],
+    "en": [
+      "Kepler’s equal areas",
+      "Why does the planet speed up?",
+      "36.53 days per sector",
+      "Compare the short arc far from the star with the long arc close to it. The line joining the bodies sweeps out equal areas in equal times as speed varies from 15.82 to 56.08 km/s.",
+      "The example uses two isolated bodies and a hypothetical elliptical orbit."
+    ]
+  },
+  {
+    "id": "core",
+    "skill": "Core",
+    "seconds": 9,
+    "pt": [
+      "A órbita de Mercúrio",
+      "Um círculo basta para prever a posição?",
+      "88 dias de comparação com o JPL Horizons",
+      "O círculo e a elipse começam na mesma direção. A diferença angular máxima em relação à efeméride chega a 44,73° no círculo e a cerca de 0,002° na elipse.",
+      "A comparação é heliocêntrica e cobre uma órbita. O erro de longo prazo exige outro teste."
+    ],
+    "en": [
+      "Mercury’s orbit",
+      "Can a circle predict Mercury’s position?",
+      "88 days compared with JPL Horizons",
+      "Both models start in the same direction. The maximum angular difference from the ephemeris reaches 44.73° for the circle and about 0.002° for the ellipse.",
+      "The comparison uses a Sun-centred frame and spans one orbit. Long-term error requires a separate test."
+    ]
+  },
+  {
+    "id": "shock",
+    "skill": "Hydrodynamics",
+    "seconds": 8,
+    "pt": [
+      "Tubo de choque",
+      "O que acontece quando a barreira se rompe?",
+      "A pressão inicial é dez vezes maior à esquerda",
+      "A rarefação avança à esquerda. À direita, a frente de choque ultrapassa a descontinuidade de contato. Compare os perfis de densidade com a solução exata do problema de Sod.",
+      "O gás ideal evolui em uma dimensão. As partículas coloridas ajudam a acompanhar o movimento."
+    ],
+    "en": [
+      "Shock tube",
+      "What happens when the barrier breaks?",
+      "Initial pressure is ten times higher on the left",
+      "A rarefaction travels left. On the right, the shock outruns the contact discontinuity. Compare the density profiles with the exact solution to Sod’s shock tube problem.",
+      "This is a one-dimensional ideal gas. Coloured particles help visualise motion."
+    ]
+  },
+  {
+    "id": "test",
+    "skill": "Validation",
+    "seconds": 8,
+    "pt": [
+      "O teste de NGC 2403",
+      "O halo prevê a rotação externa?",
+      "52 pontos no ajuste e 21 no teste",
+      "Os pontos brancos vêm do SPARC. Nos raios externos, a raiz do erro quadrático médio cai de 75,46 para 8,56 km/s quando o modelo inclui um halo logarítmico.",
+      "O modelo ainda subestima a velocidade nos 21 pontos externos. Os resíduos mostram onde a hipótese falha."
+    ],
+    "en": [
+      "Testing NGC 2403",
+      "Can a halo predict outer rotation?",
+      "52 points for fitting and 21 for testing",
+      "White points come from SPARC. In the shaded region, adding a logarithmic halo lowers the root mean square velocity error from 75.46 to 8.56 km/s.",
+      "The model still underestimates speed at all 21 outer points. The residuals show where the hypothesis fails."
+    ]
+  },
+  {
+    "id": "lens",
+    "skill": "Diagrams",
+    "seconds": 13,
+    "pt": [
+      "As cinco imagens de Refsdal",
+      "Como uma explosão aparece várias vezes?",
+      "Um atraso de cerca de 376 dias",
+      "A lente gravitacional cria caminhos diferentes até a Terra. Observe a imagem SX aparecer cerca de um ano depois de S1. O relógio acelera para mostrar a espera.",
+      "As posições e os atrasos vêm de Kelly e colaboradores. Os trajetos são esquemáticos e as imagens são desenhadas."
+    ],
+    "en": [
+      "Refsdal’s five images",
+      "How can one explosion appear several times?",
+      "A delay of about 376 days",
+      "Gravitational lensing creates several light paths to Earth. Watch image SX appear about a year after S1. The clock speeds up to show the wait.",
+      "Positions and delays come from Kelly and colleagues. The light paths are schematic and the images are drawn."
+    ]
+  },
+  {
+    "id": "sn",
+    "seconds": 6,
+    "pt": [
+      "Supernovas Ia e II-P",
+      "Duas explosões, dois relógios",
+      "SN 2011fe · Ia  /  SN 1999em · II-P",
+      "À esquerda, o modelo termonuclear avança até o dia 90. À direita, o modelo de colapso do núcleo chega ao dia 165. A sequência acelera o tempo e mostra como o material ejetado se expande.",
+      "Um modelo de uma zona estima a evolução global. Os filamentos são ilustrativos. As câmeras usam escalas diferentes, então o tamanho na tela não compara os raios físicos."
+    ],
+    "en": [
+      "Ia and II-P supernovae",
+      "Two explosions, two clocks",
+      "SN 2011fe · Ia  /  SN 1999em · II-P",
+      "On the left, the thermonuclear model runs to day 90. On the right, the core-collapse model reaches day 165. Time speeds up as the ejected material expands.",
+      "A one-zone model estimates global evolution. Filaments are illustrative. The cameras use different scales, so the apparent sizes cannot be used to compare physical radii."
+    ],
+    "skill": "Transients · V1"
+  }
 ];
 const url = new URL(location.href);
 const preferred = url.searchParams.get('lang');
 let lang = ['pt','en'].includes(preferred) ? preferred : navigator.language.startsWith('pt') ? 'pt' : 'en';
-let index = Math.max(0, scenes.findIndex(s => s.id === url.searchParams.get('scene')));
+const request = url.searchParams.get('scene');
+const active = request === 'merger' ? 'merger9' : request;
+let index = Math.max(0, scenes.findIndex(s => s.id === active));
 const labels = [...document.querySelectorAll('[data-t]')].map(el => [el, el.textContent]);
 const player = $('#hero'), film = $('#film'), dialog = $('dialog');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -62,7 +334,13 @@ const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
   b.innerHTML = '<span class="pic"><img alt="" src="media/'+id+'.jpg"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
-  b.onclick = () => select(i);
+  const tag = document.createElement('span');
+  tag.className = 'module';
+  tag.textContent = scenes[i].skill;
+  b.append(tag);
+  b.dataset.scene = id;
+  b.setAttribute('aria-haspopup','dialog');
+  b.onclick = () => { select(i); openFilm(); };
   $('.strip').append(b);
   return b;
 });
@@ -81,8 +359,10 @@ function show(){
     b.setAttribute('aria-pressed',i===index);
   });
   $('.hero').dataset.scene = scene.id;
+  $('.hero').classList.toggle('chart', !['collision','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
+  $('#caption').title=scene.skill;
   ['caption','question','metric','explain','limits'].forEach((id,i)=>$('#'+id).textContent=info[i]);
-  $('#clipNo').textContent = '0'+(index+1)+' / 05';
+  $('#clipNo').textContent = String(index+1).padStart(2,'0')+' / '+scenes.length;
   $('#direct').href = 'media/'+scene.id+'.mp4';
   $('#prev').setAttribute('aria-label',lang==='pt'?'Cena anterior':'Previous scene');
   $('#next').setAttribute('aria-label',lang==='pt'?'Próxima cena':'Next scene');
@@ -108,13 +388,11 @@ function select(i,initial=false){
     player.load();
   }
   show();
-  const strip=$('.strip'), b=buttons[index];
-  strip.scrollLeft=b.offsetLeft-strip.offsetLeft-(strip.clientWidth-b.offsetWidth)/2;
   if(!initial) updateURL();
   preview();
 }
-$('#next').onclick = ()=>select(index+1);
-$('#prev').onclick = ()=>select(index-1);
+$('#next').onclick = ()=>step(1);
+$('#prev').onclick = ()=>step(-1);
 for(const id of ['pt','en']) $('#'+id).onclick=()=>{lang=id;show();updateURL()};
 $('#toggle').onclick=()=>{playing=player.paused;preview()};
 player.onpause=player.onplay=toggleLabel;
@@ -122,16 +400,25 @@ player.ontimeupdate=()=>$('#progress').style.transform='scaleX('+(player.current
 document.addEventListener('visibilitychange',preview);
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;preview()}).observe(player);
 reduced.addEventListener('change',()=>{playing=!reduced.matches;preview()});
-$('#watch').onclick=()=>{
+$('#watch').onclick=openFilm;
+function openFilm(){
   const info=scenes[index][lang];
   player.pause();
   $('#modalTitle').textContent=info[0]+' · '+info[2];
   $('#desc').textContent=info[3]+' '+info[4];
   film.poster=player.poster;
   film.src=player.src;
-  dialog.showModal();
+  $('#source').href=player.src;
+  if(!dialog.open) dialog.showModal();
+  dialog.scrollTop=0;
   film.play().catch(()=>{});
 };
+function step(delta){
+  select(index+delta);
+  openFilm();
+}
+$('#before').onclick=()=>step(-1);
+$('#after').onclick=()=>step(1);
 $('#exit').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 dialog.onclose=()=>{film.pause();film.removeAttribute('src');film.load();preview()};

@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AstroKelvin Studio · Kevyn em Kelvin</title>
-<meta name="description" content="Assista a cinco simulações astronômicas e conheça os modelos físicos por trás de cada cena. Explore five astrophysics simulations and their physical assumptions.">
+<meta name="description" content="Assista a simulações das 12 skills do AstroKelvin Studio e conheça os modelos físicos por trás de cada cena. Explore all 12 simulation skills and their physical assumptions.">
 <meta property="og:title" content="AstroKelvin Studio · Kevyn em Kelvin">
-<meta property="og:description" content="De um disco de acreção a um encontro de galáxias. Five simulated views of the universe.">
-<meta property="og:image" content="https://maiconkevyn.github.io/astrokelvin-studio/media/kerr.jpg">
+<meta property="og:description" content="Buracos negros, supernovas e fusões de galáxias. Explore 12 astrophysics skills.">
+<meta property="og:image" content="https://maiconkevyn.github.io/astrokelvin-studio/media/collision.jpg">
 <meta name="theme-color" content="#05050b">
 <link rel="icon" href="media/k.webp">
 <link rel="preload" href="media/Nunito.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="studio.css">
-<script defer src="studio.js"></script>
+<link rel="stylesheet" href="studio.css?v=12">
+<script defer src="studio.js?v=12"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -32,26 +32,26 @@
 <main>
 <section class="hero wrap" aria-labelledby="title">
 <div class="stage">
-<video id="hero" playsinline muted loop preload="metadata" poster="media/kerr.jpg" src="media/kerr.mp4" aria-hidden="true"></video>
+<video id="hero" playsinline muted loop preload="metadata" poster="media/collision.jpg" src="media/collision.mp4" aria-hidden="true"></video>
 </div>
 <div class="intro">
 <div class="eyebrow"><i></i><span data-t="eyebrow">Laboratório de astrofísica</span></div>
 <h1 id="title">AstroKelvin<br><span>Studio</span></h1>
-<p data-t="intro">Um plugin para o Codex que transforma modelos físicos e dados astronômicos em animações.</p>
+<p data-t="intro">Explore as 12 skills de simulação do plugin para Codex, das órbitas de planetas às colisões de buracos negros.</p>
 <div class="actions"><button id="watch"><svg><use href="#play"/></svg><span data-t="watch">Ver simulação</span></button>
 <a href="#model"><span data-t="how">Como funciona</span> <svg><use href="#arrow"/></svg></a></div>
 </div>
 <div class="caption">
 <button id="toggle"><svg><use href="#play"/></svg></button>
-<div><span id="clipNo">01 / 05</span><strong id="caption">Disco de acreção</strong></div>
+<div><span id="clipNo">01 / 16</span><strong id="caption">Colisão frontal</strong></div>
 <div class="position"><div id="progress"></div></div>
 </div>
 </section>
 <section class="wrap gallery" id="gallery" aria-labelledby="films">
-<div class="bar"><h2 id="films" data-t="gallery">Simulações</h2><span>05</span>
+<div class="bar"><h2 id="films" data-t="gallery">Simulações</h2><span id="total">16</span>
 <div class="arrows"><button id="prev"><svg><use href="#arrow"/></svg></button><button id="next"><svg><use href="#arrow"/></svg></button></div></div>
 <div class="strip"></div>
-<noscript><p><a href="media/kerr.mp4">Kerr</a> · <a href="media/merger.mp4">Galaxies</a> · <a href="media/sn.mp4">Ia / II-P</a> · <a href="media/earth.mp4">Earth</a> · <a href="media/rings.mp4">Saturn</a></p></noscript>
+<noscript><p><a href="media/collision.mp4">Colisão frontal / Head-on collision</a> · <a href="media/merger9.mp4">Fusão de galáxias / Galaxy merger</a> · <a href="media/remnant.mp4">Depois da supernova / Supernova remnant</a> · <a href="media/earth.mp4">Terra / Earth</a> · <a href="media/kerr.mp4">Disco de acreção / Accretion disk</a> · <a href="media/bands.mp4">Uma explosão em quatro bandas / Four views of an explosion</a> · <a href="media/io.mp4">Lava em Io / Lava on Io</a> · <a href="media/rings.mp4">Anéis de Saturno / Saturn’s rings</a> · <a href="media/stars.mp4">Eclipse estelar / Stellar eclipse</a> · <a href="media/halo.mp4">Rotação e matéria escura / Dark matter and rotation</a> · <a href="media/orbits.mp4">Áreas iguais de Kepler / Kepler’s equal areas</a> · <a href="media/core.mp4">A órbita de Mercúrio / Mercury’s orbit</a> · <a href="media/shock.mp4">Tubo de choque / Shock tube</a> · <a href="media/test.mp4">O teste de NGC 2403 / Testing NGC 2403</a> · <a href="media/lens.mp4">As cinco imagens de Refsdal / Refsdal’s five images</a> · <a href="media/sn.mp4">Supernovas Ia e II-P / Ia and II-P supernovae</a></p></noscript>
 </section>
 <section class="wrap story" id="model">
 <div><div class="eyebrow"><i></i><span data-t="model">Modelo físico</span></div>
@@ -60,10 +60,10 @@
 </section>
 <section class="wrap story science">
 <div><div class="eyebrow"><i></i>AstroKelvin Studio</div><h2 data-t="proof">O que os dados confirmam?</h2></div>
-<div><p data-t="stats">Nas supernovas, comparamos o brilho previsto com o trecho final da curva de luz de cada evento. O controle repete a última magnitude conhecida.</p>
-<div class="scale" aria-hidden="true"></div><h3 data-t="result">12 de 24 cenários</h3>
-<p data-t="compare">O modelo teve erro absoluto médio menor em metade dos cenários. Para as duas supernovas desta galeria, o controle venceu. O teste mede o brilho, sem validar a textura da explosão.</p>
-<p class="notice" data-t="access">Esta prévia pública reúne cinco filmes. O plugin com 11 skills e os conjuntos de dados permanecem privados.</p></div>
+<div><p data-t="stats">Para testar o brilho das supernovas, reservamos o trecho final de cada curva de luz. Comparamos a V2 com um controle que repete a última magnitude conhecida.</p>
+<div class="scale" aria-hidden="true"></div><h3 data-t="result">13 de 24 cenários</h3>
+<p data-t="compare">A V2 teve erro menor nesses 13 casos. Na média das 285 medidas reservadas, o controle venceu por 0,829 a 0,865 mag. Esse teste avalia o brilho da V2. A forma do gás e os novos mapas da V3 exigem testes próprios.</p>
+<p class="notice" data-t="access">A galeria é pública. O plugin e os conjuntos de dados permanecem privados. Os filmes são silenciosos e alguns têm textos em português.</p></div>
 </section>
 <section class="wrap sources" id="credits"><h2 data-t="credits">Créditos</h2>
 <p data-t="original">Simulações de Kevyn em Kelvin. As instituições citadas são fontes de dados e não endossam o projeto.</p>
@@ -75,7 +75,11 @@
 <footer class="wrap"><span>© Kevyn em Kelvin</span><a href="#top" data-t="back">Voltar ao início ↑</a></footer>
 <dialog aria-labelledby="modalTitle">
 <div><strong id="modalTitle"></strong><button id="exit"><svg><use href="#close"/></svg></button></div>
-<video id="film" controls playsinline muted preload="none"></video><p id="desc"></p>
+<video id="film" aria-labelledby="modalTitle" aria-describedby="desc" controls playsinline muted preload="none"></video><p id="desc"></p><div class="playbar">
+<button id="before"><svg><use href="#arrow"/></svg><span data-t="before">Anterior</span></button>
+<a href="media/collision.mp4" id="source" data-t="file">Abrir MP4</a>
+<button id="after"><span data-t="after">Próxima</span><svg><use href="#arrow"/></svg></button>
+</div>
 </dialog>
 </body>
 </html>
