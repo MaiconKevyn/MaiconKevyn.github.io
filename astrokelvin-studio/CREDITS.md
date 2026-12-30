@@ -57,3 +57,7 @@ AstroKelvin Studio · Comets V3. Pulso de vento solar simulado, comparação da 
 ### Poeira sobre Io / Dust over Io
 
 AstroKelvin Studio · Volcanoes V8. Projeção de trajetórias balísticas em gravidade central. O depósito é simulado e a cor é atribuída. / Ballistic trajectories in a central gravitational field. Simulated deposits in assigned colours.
+
+### Campo magnético global / Global magnetic field
+
+Kidder, Pfeiffer, Scheel et al., SXS Collaboration, [SXS:BBH:0305 Lev6](https://doi.org/10.5281/zenodo.3301877), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AstroKelvin Studio · Black Holes V15. Centros interpolados e reorientados, geometria aproximada, evolução do plasma e do campo magnético global e transferência radiativa pelo Studio. / Interpolated and reoriented centres, approximate geometry, plasma evolution, global magnetic field and radiative transfer computed by the Studio.

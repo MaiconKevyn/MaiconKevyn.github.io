@@ -17,6 +17,25 @@ const english = {
 };
 const scenes = [
   {
+    "id": "binary15",
+    "skill": "Black Holes · V15",
+    "seconds": 24,
+    "pt": [
+      "Campo magnético global",
+      "Como muda a luz do disco?",
+      "Três órbitas até a fusão",
+      "Pause aos 20 segundos e alterne entre V15 e V14. A trajetória SXS e a câmera são as mesmas. Na V15, o campo magnético evolui em todo o disco. A luz emitida antes da formação do horizonte comum ainda chega à câmera.",
+      "A geometria é aproximada. A malha e a emissão também mudaram. O brilho não mede diretamente o campo magnético. Cor e ganho são ilustrativos."
+    ],
+    "en": [
+      "Global magnetic field",
+      "How does the light from the disk change?",
+      "Three orbits to merger",
+      "Pause at 20 seconds and switch between V15 and V14. Both use the same SXS trajectory and camera. V15 evolves the magnetic field across the entire disk. Light emitted before the common horizon formed is still reaching the camera.",
+      "The geometry is approximate. The mesh and emission model changed too. Brightness does not directly measure magnetic field strength. Colour and gain are illustrative."
+    ]
+  },
+  {
     "id": "binary14",
     "skill": "Black Holes · V14",
     "seconds": 24,
@@ -676,7 +695,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=371ce1605266" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=eef963ba8a85" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;
@@ -702,7 +721,7 @@ function show(){
     b.setAttribute('aria-pressed',i===index);
   });
   $('.hero').dataset.scene = scene.id;
-  $('.hero').classList.toggle('chart', !['binary14','binary13','collision','merger10','infrared10','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
+  $('.hero').classList.toggle('chart', !['binary15','binary14','binary13','collision','merger10','infrared10','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
   $('#caption').title=scene.skill;
   ['caption','question','metric','explain','limits'].forEach((id,i)=>$('#'+id).textContent=info[i]);
   $('#clipNo').textContent = String(index+1).padStart(2,'0')+' / '+scenes.length;
@@ -745,6 +764,8 @@ new IntersectionObserver(([e])=>{visible=e.isIntersecting;preview()}).observe(pl
 reduced.addEventListener('change',()=>{playing=!reduced.matches;preview()});
 $('#watch').onclick=()=>openFilm();
 const views = {
+  binary15:['binary14','Ver a V14','See V14'],
+  binary14:['binary15','Ver a V15','See V15'],
   merger10:['infrared10','Ver no infravermelho','Switch to infrared'],
   infrared10:['merger10','Ver em luz visível','Switch to visible light'],
   clumps:['filters','Ver os quatro filtros','See all four filters'],

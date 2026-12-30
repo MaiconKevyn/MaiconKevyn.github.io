@@ -2,14 +2,14 @@
 
 [Explorar em português](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt) · [Explore in English](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en) · [Créditos e licenças / Credits and licences](CREDITS.md)
 
-Veja as 13 skills de Kevyn em Kelvin em 34 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a fusão de galáxias ou a [V4 de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) para trocar de vista no mesmo instante.
+Veja as 13 skills de Kevyn em Kelvin em 35 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a binária V15, a fusão de galáxias ou a [V4 de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) para trocar de vista no mesmo instante.
 
-Explore 34 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the galaxy merger or [SN 2010jl V4](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) to switch views at the same instant.
+Explore 35 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the V15 binary, the galaxy merger or [SN 2010jl V4](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) to switch views at the same instant.
 
-| Black Holes · V14 | Cinematic · V10 | Transients · V4.1 |
+| Black Holes · V15 | Cinematic · V10 | Transients · V4.1 |
 | :---: | :---: | :---: |
-| [![Três voltas até a fusão](media/binary14.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary14) | [![Pontes de estrelas](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [![Filamentos de SN 2010jl](media/clumps41.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps41) |
-| [Três voltas até a fusão](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary14) | [Pontes de estrelas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [Filamentos de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps41) |
+| [![Campo magnético global](media/binary15.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary15) | [![Pontes de estrelas](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [![Filamentos de SN 2010jl](media/clumps41.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps41) |
+| [Campo magnético global](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary15) | [Pontes de estrelas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [Filamentos de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps41) |
 
 | Planets · V8 | Planets · V6 | Volcanoes · V8 |
 | :---: | :---: | :---: |
@@ -33,10 +33,10 @@ Explore 34 films from all 13 skills by Kevyn em Kelvin. Select an animation for 
 
 ## English
 
-| Black Holes · V14 | Cinematic · V10 | Transients · V4.1 |
+| Black Holes · V15 | Cinematic · V10 | Transients · V4.1 |
 | :---: | :---: | :---: |
-| [![Three orbits to merger](media/binary14.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary14) | [![Stellar bridges](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [![Filaments of SN 2010jl](media/clumps41.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps41) |
-| [Three orbits to merger](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary14) | [Stellar bridges](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [Filaments of SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps41) |
+| [![Global magnetic field](media/binary15.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary15) | [![Stellar bridges](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [![Filaments of SN 2010jl](media/clumps41.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps41) |
+| [Global magnetic field](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary15) | [Stellar bridges](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [Filaments of SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps41) |
 
 | Planets · V8 | Planets · V6 | Volcanoes · V8 |
 | :---: | :---: | :---: |
