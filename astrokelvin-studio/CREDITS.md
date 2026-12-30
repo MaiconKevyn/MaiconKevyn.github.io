@@ -45,3 +45,7 @@ AstroKelvin Studio · Transients. Corte esquemático e expansão do gás calcula
 ### Filamentos de SN 2010jl / Filaments of SN 2010jl
 
 AstroKelvin Studio · Transients V4.1. Composição em quatro bandas com cores atribuídas. Modos de Rayleigh–Taylor sobre a casca da V4 e dispersão de uma camada isotérmica simulada em 2D. / Four-band composite in assigned colours. Rayleigh–Taylor modes on the V4 shell and dispersion from a 2D isothermal layer model.
+
+### Três voltas até a fusão / Three orbits to merger
+
+Kidder, Pfeiffer, Scheel et al., SXS Collaboration, [SXS:BBH:0305 Lev6](https://doi.org/10.5281/zenodo.3301877), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AstroKelvin Studio · Black Holes V14. Centros interpolados e reorientados, métrica aproximada, plasma e transferência radiativa calculados pelo Studio. / Interpolated and reoriented centres, approximate metric, plasma and radiative transfer computed by the Studio.

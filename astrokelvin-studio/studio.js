@@ -17,6 +17,25 @@ const english = {
 };
 const scenes = [
   {
+    "id": "binary14",
+    "skill": "Black Holes · V14",
+    "seconds": 24,
+    "pt": [
+      "Três voltas até a fusão",
+      "Por que ainda vemos dois buracos negros?",
+      "Três órbitas e o remanescente",
+      "Pause aos 20 segundos. O primeiro horizonte comum já aparece na simulação de referência, mas a luz que contornou o par chega depois. As trajetórias vêm do catálogo SXS.",
+      "A geometria do espaço-tempo é aproximada. O plasma evolui em uma malha móvel e a turbulência é modelada localmente. As cores são atribuídas."
+    ],
+    "en": [
+      "Three orbits to merger",
+      "Why can we still see two black holes?",
+      "Three orbits and the remnant",
+      "Pause at 20 seconds. The first common horizon has formed in the reference simulation, but light that travelled around the pair arrives later. The trajectories come from the SXS catalogue.",
+      "The spacetime geometry is approximate. Plasma evolves on a moving mesh, and turbulence is modelled locally. Colours are assigned."
+    ]
+  },
+  {
     "id": "binary13",
     "skill": "Black Holes · V13",
     "seconds": 13,
@@ -619,7 +638,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=0be78e9b4fb8" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=40a7871eb316" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;
@@ -645,7 +664,7 @@ function show(){
     b.setAttribute('aria-pressed',i===index);
   });
   $('.hero').dataset.scene = scene.id;
-  $('.hero').classList.toggle('chart', !['binary13','collision','merger10','infrared10','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
+  $('.hero').classList.toggle('chart', !['binary14','binary13','collision','merger10','infrared10','merger9','kerr','earth','rings','io','sn'].includes(scene.id));
   $('#caption').title=scene.skill;
   ['caption','question','metric','explain','limits'].forEach((id,i)=>$('#'+id).textContent=info[i]);
   $('#clipNo').textContent = String(index+1).padStart(2,'0')+' / '+scenes.length;
