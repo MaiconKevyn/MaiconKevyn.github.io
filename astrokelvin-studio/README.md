@@ -2,61 +2,61 @@
 
 [Explorar em português](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt) · [Explore in English](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en) · [Créditos e licenças / Credits and licences](CREDITS.md)
 
-Veja as 13 skills de Kevyn em Kelvin em 28 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a fusão de galáxias ou a supernova SN 2010jl para trocar de vista no mesmo instante.
+Veja as 13 skills de Kevyn em Kelvin em 30 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a fusão de galáxias ou a supernova SN 2010jl para trocar de vista no mesmo instante.
 
-Explore 28 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the galaxy merger or supernova SN 2010jl to switch views at the same instant.
+Explore 30 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the galaxy merger or supernova SN 2010jl to switch views at the same instant.
 
-| Black Holes · V13 | Transients · V4 | Cinematic · V10 |
-|:---:|:---:|:---:|
-| [![Fusão orbital](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [![Arcos na supernova](media/clumps.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) | [![Fusão de galáxias](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) |
-| [Fusão orbital](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [Arcos na supernova](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) | [Fusão de galáxias](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) |
+| Black Holes · V13 | Cinematic · V10 | Transients · V4 |
+| :---: | :---: | :---: |
+| [![Fusão orbital](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [![Pontes de estrelas](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [![Filamentos de SN 2010jl](media/clumps.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) |
+| [Fusão orbital](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=binary13) | [Pontes de estrelas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=merger10) | [Filamentos de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) |
 
-| Planets · V8 | Volcanoes · V7 | Stars |
-|:---:|:---:|:---:|
-| [![Nuvens de Bornéu](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [![Lava em Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) | [![Eclipse estelar](media/stars.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=stars) |
-| [Nuvens de Bornéu](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [Lava em Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) | [Eclipse estelar](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=stars) |
+| Planets · V8 | Planets · V6 | Volcanoes · V7 |
+| :---: | :---: | :---: |
+| [![Uma nuvem em Bornéu](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [![Impacto na Lua](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [![Lava em Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) |
+| [Uma nuvem em Bornéu](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [Impacto na Lua](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [Lava em Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) |
 
-| Galaxies | Orbits | Core |
-|:---:|:---:|:---:|
-| [![Rotação e matéria escura](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) | [![Áreas iguais de Kepler](media/orbits.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=orbits) | [![A órbita de Mercúrio](media/core.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=core) |
-| [Rotação e matéria escura](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) | [Áreas iguais de Kepler](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=orbits) | [A órbita de Mercúrio](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=core) |
+| Comets · V2 | Stars | Galaxies |
+| :---: | :---: | :---: |
+| [![Cauda de plasma](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [![Estrelas de nêutrons](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [![Rotação e matéria escura](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
+| [Cauda de plasma](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [Estrelas de nêutrons](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [Rotação e matéria escura](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
 
-| Hydrodynamics | Diagrams | Validation |
-|:---:|:---:|:---:|
-| [![Tubo de choque](media/shock.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=shock) | [![As cinco imagens de Refsdal](media/lens.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lens) | [![O teste de NGC 2403](media/test.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=test) |
-| [Tubo de choque](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=shock) | [As cinco imagens de Refsdal](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lens) | [O teste de NGC 2403](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=test) |
+| Core | Orbits | Diagrams |
+| :---: | :---: | :---: |
+| [![Órbita de Mercúrio](media/core.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=core) | [![Áreas iguais de Kepler](media/orbits.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=orbits) | [![As cinco imagens de Refsdal](media/lens.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lens) |
+| [Órbita de Mercúrio](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=core) | [Áreas iguais de Kepler](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=orbits) | [As cinco imagens de Refsdal](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lens) |
 
-| Comets · V2 | Planets · V6 | Transients · V2 |
-|:---:|:---:|:---:|
-| [![Duas caudas de um cometa](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [![Impacto na Lua](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [![Ejeção de uma II-P](media/ejecta.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=ejecta) |
-| [Duas caudas de um cometa](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [Impacto na Lua](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [Ejeção de uma II-P](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=ejecta) |
+| Hydrodynamics | Transients · V2 | Validation |
+| :---: | :---: | :---: |
+| [![Tubo de choque de Sod](media/shock.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=shock) | [![Do núcleo à explosão](media/camadas.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=camadas) | [![Teste de NGC 2403](media/test.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=test) |
+| [Tubo de choque de Sod](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=shock) | [Do núcleo à explosão](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=camadas) | [Teste de NGC 2403](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=test) |
 
 ## English
 
-| Black Holes · V13 | Transients · V4 | Cinematic · V10 |
-|:---:|:---:|:---:|
-| [![Orbiting black holes](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [![Supernova arcs](media/clumps.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) | [![Galaxy merger](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) |
-| [Orbiting black holes](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [Supernova arcs](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) | [Galaxy merger](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) |
+| Black Holes · V13 | Cinematic · V10 | Transients · V4 |
+| :---: | :---: | :---: |
+| [![Orbital merger](media/binary13.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [![Stellar bridges](media/merger10.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [![Filaments of SN 2010jl](media/clumps.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) |
+| [Orbital merger](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=binary13) | [Stellar bridges](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=merger10) | [Filaments of SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) |
 
-| Planets · V8 | Volcanoes · V7 | Stars |
-|:---:|:---:|:---:|
-| [![Clouds over Borneo](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [![Lava on Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) | [![Stellar eclipse](media/stars.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=stars) |
-| [Clouds over Borneo](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [Lava on Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) | [Stellar eclipse](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=stars) |
+| Planets · V8 | Planets · V6 | Volcanoes · V7 |
+| :---: | :---: | :---: |
+| [![A cloud over Borneo](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [![Lunar impact](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [![Lava on Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) |
+| [A cloud over Borneo](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [Lunar impact](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [Lava on Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) |
 
-| Galaxies | Orbits | Core |
-|:---:|:---:|:---:|
-| [![Dark matter and rotation](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) | [![Kepler’s equal areas](media/orbits.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=orbits) | [![Mercury’s orbit](media/core.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=core) |
-| [Dark matter and rotation](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) | [Kepler’s equal areas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=orbits) | [Mercury’s orbit](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=core) |
+| Comets · V2 | Stars | Galaxies |
+| :---: | :---: | :---: |
+| [![Plasma tail](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [![Neutron stars](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [![Rotation and dark matter](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
+| [Plasma tail](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [Neutron stars](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [Rotation and dark matter](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
 
-| Hydrodynamics | Diagrams | Validation |
-|:---:|:---:|:---:|
-| [![Shock tube](media/shock.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=shock) | [![Refsdal’s five images](media/lens.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lens) | [![Testing NGC 2403](media/test.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=test) |
-| [Shock tube](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=shock) | [Refsdal’s five images](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lens) | [Testing NGC 2403](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=test) |
+| Core | Orbits | Diagrams |
+| :---: | :---: | :---: |
+| [![Mercury’s orbit](media/core.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=core) | [![Kepler’s equal areas](media/orbits.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=orbits) | [![Five images of Refsdal](media/lens.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lens) |
+| [Mercury’s orbit](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=core) | [Kepler’s equal areas](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=orbits) | [Five images of Refsdal](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lens) |
 
-| Comets · V2 | Planets · V6 | Transients · V2 |
-|:---:|:---:|:---:|
-| [![Two comet tails](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [![Lunar impact](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [![Type II-P ejecta](media/ejecta.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=ejecta) |
-| [Two comet tails](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [Lunar impact](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [Type II-P ejecta](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=ejecta) |
+| Hydrodynamics | Transients · V2 | Validation |
+| :---: | :---: | :---: |
+| [![Sod shock tube](media/shock.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=shock) | [![From core to explosion](media/camadas.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=camadas) | [![Testing NGC 2403](media/test.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=test) |
+| [Sod shock tube](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=shock) | [From core to explosion](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=camadas) | [Testing NGC 2403](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=test) |
 
 Os GIFs têm escalas e tempos independentes. / GIF previews use independent spatial and time scales.
 

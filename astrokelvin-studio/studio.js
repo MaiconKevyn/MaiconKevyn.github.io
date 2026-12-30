@@ -359,6 +359,25 @@ const scenes = [
     "skill": "Planets"
   },
   {
+    "id": "bns",
+    "skill": "Stars",
+    "seconds": 12,
+    "pt": [
+      "Estrelas de nêutrons",
+      "Onde surge a ponte de matéria?",
+      "Fusão de uma binária compacta",
+      "Siga os dois núcleos até a faixa de matéria que os une. O plano usa cortes de densidade equatorial de uma simulação publicada pelo Einstein Toolkit.",
+      "As cristas ilustram a fase orbital com atraso visual. A cor é atribuída. O filme não mede a amplitude das ondas gravitacionais."
+    ],
+    "en": [
+      "Neutron stars",
+      "Where does the bridge form?",
+      "A compact binary merger",
+      "Follow the two cores until a ribbon of matter connects them. This view uses equatorial density slices from a simulation published by the Einstein Toolkit.",
+      "The wave crests illustrate orbital phase with a visual delay. Colours are assigned. The film does not measure gravitational wave amplitude."
+    ]
+  },
+  {
     "id": "stars",
     "skill": "Stars",
     "seconds": 10,
@@ -492,6 +511,25 @@ const scenes = [
     ]
   },
   {
+    "id": "camadas",
+    "skill": "Transients · V2",
+    "seconds": 14,
+    "pt": [
+      "Do núcleo à explosão",
+      "O que acontece antes do clarão?",
+      "Supernova do tipo II-P",
+      "Observe o núcleo se contrair e acompanhe a frente de choque até a superfície. Após o clarão, a câmera recua e revela a expansão das camadas de gás.",
+      "O corte inicial é esquemático. O relógio acelera, e as cores e o brilho foram adaptados para mostrar a estrutura."
+    ],
+    "en": [
+      "From core to explosion",
+      "What happens before the flash?",
+      "Type II-P supernova",
+      "Watch the core contract and follow the shock front to the surface. After the flash, the camera pulls back to reveal expanding layers of gas.",
+      "The opening cutaway is schematic. Time accelerates. Colour and brightness are adjusted to reveal structure."
+    ]
+  },
+  {
     "id": "ejecta",
     "skill": "Transients · V2",
     "seconds": 8,
@@ -562,7 +600,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=14" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=f42643a08b56" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;

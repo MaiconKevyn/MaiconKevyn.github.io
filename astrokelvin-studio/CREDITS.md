@@ -33,3 +33,11 @@ Simulations rendered by AstroKelvin Studio, by Kevyn em Kelvin. Colour, framing 
 Os GIFs usam trechos redimensionados e reamostrados. Alguns recortes mostram apenas uma parte do diagrama. As cenas lado a lado têm escalas independentes. As licenças citadas se aplicam aos respectivos materiais. O símbolo K térmico e a marca Kevyn em Kelvin não estão incluídos em uma licença aberta.
 
 The GIFs resize and resample excerpts. Some previews crop a diagram to show its main panel. Side-by-side scenes have independent scales. Each licence applies to the identified material. No open licence is granted for the thermal K symbol or the Kevyn em Kelvin brand.
+
+### Do núcleo à explosão / From core to explosion
+
+AstroKelvin Studio · Transients. Corte esquemático e expansão do gás calculada em três dimensões. / Schematic cutaway and three-dimensional gas expansion model.
+
+### Estrelas de nêutrons / Neutron stars
+
+[Einstein Toolkit · Binary Neutron Star](https://einsteintoolkit.org/gallery/bns/index.html), 2026-06-04, LORENE. Densidade equatorial reconstruída e renderizada pelo Studio, plano 5. Ondas esquemáticas. / Equatorial density reconstructed and rendered by the Studio, shot 5. Schematic waves.
