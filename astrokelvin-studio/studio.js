@@ -283,6 +283,25 @@ const scenes = [
     ]
   },
   {
+    "id": "io8",
+    "skill": "Volcanoes · V8",
+    "seconds": 6,
+    "pt": [
+      "Poeira sobre Io",
+      "Onde a poeira volta a tocar o solo?",
+      "24 minutos em 6 segundos",
+      "Siga a pluma branca. O modelo acompanha 48 mil partículas sob a gravidade de Io e marca em vermelho onde elas voltam à superfície. Grãos lançados em direções diferentes formam um anel de depósitos.",
+      "A cor mostra concentração. A erupção é hipotética e o cálculo ignora o gás, o arrasto e a rotação de Io."
+    ],
+    "en": [
+      "Dust over Io",
+      "Where does the dust land?",
+      "24 minutes in 6 seconds",
+      "Follow the white plume. The model tracks 48,000 particles under the gravity of Io and marks their landing sites in red. Grains launched in different directions form a ring of deposits.",
+      "Colour shows concentration. This hypothetical eruption omits gas, drag and the rotation of Io."
+    ]
+  },
+  {
     "id": "io7",
     "skill": "Volcanoes · V7",
     "seconds": 6,
@@ -657,7 +676,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=451d36dcf338" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=371ce1605266" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;

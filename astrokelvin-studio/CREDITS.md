@@ -53,3 +53,7 @@ Kidder, Pfeiffer, Scheel et al., SXS Collaboration, [SXS:BBH:0305 Lev6](https://
 ### Pulso no plasma em 3D / Pulse in the 3D plasma
 
 AstroKelvin Studio · Comets V3. Pulso de vento solar simulado, comparação da MHD planar com um corte central do volume tridimensional. / Simulated solar wind pulse comparing planar MHD with a central slice of the three-dimensional volume.
+
+### Poeira sobre Io / Dust over Io
+
+AstroKelvin Studio · Volcanoes V8. Projeção de trajetórias balísticas em gravidade central. O depósito é simulado e a cor é atribuída. / Ballistic trajectories in a central gravitational field. Simulated deposits in assigned colours.
