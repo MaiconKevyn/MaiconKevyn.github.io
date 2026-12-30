@@ -302,6 +302,25 @@ const scenes = [
     ]
   },
   {
+    "id": "comet3",
+    "skill": "Comets · V3",
+    "seconds": 5,
+    "pt": [
+      "Pulso no plasma em 3D",
+      "Como o vento solar contorna o cometa?",
+      "133 minutos em cinco segundos",
+      "Compare o mesmo pulso na V2 à esquerda e no corte central da V3 à direita. A linha superior mostra íons cometários e a inferior, a intensidade do campo magnético. Na V3, o plasma pode sair do plano da imagem.",
+      "O cometa é hipotético. As cores indicam grandezas diferentes em cada linha. Quatro espécies de íons compartilham o escoamento."
+    ],
+    "en": [
+      "Pulse in the 3D plasma",
+      "How does solar wind flow around a comet?",
+      "133 minutes in five seconds",
+      "Compare the same pulse in the planar V2 model on the left and the central slice of the V3 volume on the right. The top row shows cometary ions and the bottom row shows magnetic field strength. In V3, plasma can leave the image plane.",
+      "This is a hypothetical comet. Colours encode different quantities in each row. Four ion species share one flow. On-screen labels are in Portuguese."
+    ]
+  },
+  {
     "id": "comet",
     "skill": "Comets · V2",
     "seconds": 5,
@@ -638,7 +657,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=40a7871eb316" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=451d36dcf338" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;

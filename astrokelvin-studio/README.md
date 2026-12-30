@@ -2,9 +2,9 @@
 
 [Explorar em português](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt) · [Explore in English](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en) · [Créditos e licenças / Credits and licences](CREDITS.md)
 
-Veja as 13 skills de Kevyn em Kelvin em 32 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a fusão de galáxias ou a [V4 de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) para trocar de vista no mesmo instante.
+Veja as 13 skills de Kevyn em Kelvin em 33 filmes. Selecione uma animação para abrir o filme, a explicação física e os limites da cena. Pause a fusão de galáxias ou a [V4 de SN 2010jl](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=clumps) para trocar de vista no mesmo instante.
 
-Explore 32 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the galaxy merger or [SN 2010jl V4](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) to switch views at the same instant.
+Explore 33 films from all 13 skills by Kevyn em Kelvin. Select an animation for the full film, physical model and limitations. Pause the galaxy merger or [SN 2010jl V4](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=clumps) to switch views at the same instant.
 
 | Black Holes · V14 | Cinematic · V10 | Transients · V4.1 |
 | :---: | :---: | :---: |
@@ -16,10 +16,10 @@ Explore 32 films from all 13 skills by Kevyn em Kelvin. Select an animation for 
 | [![Uma nuvem em Bornéu](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [![Impacto na Lua](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [![Lava em Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) |
 | [Uma nuvem em Bornéu](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=tower) | [Impacto na Lua](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=lunar) | [Lava em Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=io7) |
 
-| Comets · V2 | Stars | Galaxies |
+| Comets · V3 | Stars | Galaxies |
 | :---: | :---: | :---: |
-| [![Cauda de plasma](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [![Estrelas de nêutrons](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [![Rotação e matéria escura](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
-| [Cauda de plasma](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet) | [Estrelas de nêutrons](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [Rotação e matéria escura](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
+| [![Pulso no plasma em 3D](media/comet3.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet3) | [![Estrelas de nêutrons](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [![Rotação e matéria escura](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
+| [Pulso no plasma em 3D](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=comet3) | [Estrelas de nêutrons](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=bns) | [Rotação e matéria escura](https://maiconkevyn.github.io/astrokelvin-studio/?lang=pt&scene=halo) |
 
 | Core | Orbits | Diagrams |
 | :---: | :---: | :---: |
@@ -43,10 +43,10 @@ Explore 32 films from all 13 skills by Kevyn em Kelvin. Select an animation for 
 | [![A cloud over Borneo](media/tower.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [![Lunar impact](media/lunar.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [![Lava on Io](media/io7.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) |
 | [A cloud over Borneo](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=tower) | [Lunar impact](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=lunar) | [Lava on Io](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=io7) |
 
-| Comets · V2 | Stars | Galaxies |
+| Comets · V3 | Stars | Galaxies |
 | :---: | :---: | :---: |
-| [![Plasma tail](media/comet.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [![Neutron stars](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [![Rotation and dark matter](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
-| [Plasma tail](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet) | [Neutron stars](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [Rotation and dark matter](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
+| [![Pulse in the 3D plasma](media/comet3.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet3) | [![Neutron stars](media/bns.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [![Rotation and dark matter](media/halo.gif)](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
+| [Pulse in the 3D plasma](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=comet3) | [Neutron stars](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=bns) | [Rotation and dark matter](https://maiconkevyn.github.io/astrokelvin-studio/?lang=en&scene=halo) |
 
 | Core | Orbits | Diagrams |
 | :---: | :---: | :---: |

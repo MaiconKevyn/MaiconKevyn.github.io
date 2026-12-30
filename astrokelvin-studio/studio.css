@@ -55,7 +55,7 @@ h2{font-size:clamp(30px,3.2vw,50px);letter-spacing:-.019em;line-height:1.09;font
 #prev svg{transform:rotate(180deg)}
 .strip{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:26px clamp(10px,1.4vw,23px)}
 .film{align-self:start;text-align:left;min-width:0}
-.film img{display:block;position:absolute;width:400%;height:800%;max-width:none}
+.film img{display:block;position:absolute;width:400%;height:900%;max-width:none}
 .film .pic{aspect-ratio:16/9;display:block;transition:filter .2s;position:relative;overflow:hidden;border-radius:12px;background:#000}
 .film .pic:after{content:"";position:absolute;inset:0;border:1px solid #ffffff25;border-radius:inherit}
 .film[aria-pressed=true] .pic:after{border:2px solid var(--gold)}

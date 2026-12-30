@@ -49,3 +49,7 @@ AstroKelvin Studio · Transients V4.1. Composição em quatro bandas com cores a
 ### Três voltas até a fusão / Three orbits to merger
 
 Kidder, Pfeiffer, Scheel et al., SXS Collaboration, [SXS:BBH:0305 Lev6](https://doi.org/10.5281/zenodo.3301877), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AstroKelvin Studio · Black Holes V14. Centros interpolados e reorientados, métrica aproximada, plasma e transferência radiativa calculados pelo Studio. / Interpolated and reoriented centres, approximate metric, plasma and radiative transfer computed by the Studio.
+
+### Pulso no plasma em 3D / Pulse in the 3D plasma
+
+AstroKelvin Studio · Comets V3. Pulso de vento solar simulado, comparação da MHD planar com um corte central do volume tridimensional. / Simulated solar wind pulse comparing planar MHD with a central slice of the three-dimensional volume.
