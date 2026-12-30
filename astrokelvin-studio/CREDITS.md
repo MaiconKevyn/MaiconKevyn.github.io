@@ -41,3 +41,7 @@ AstroKelvin Studio · Transients. Corte esquemático e expansão do gás calcula
 ### Estrelas de nêutrons / Neutron stars
 
 [Einstein Toolkit · Binary Neutron Star](https://einsteintoolkit.org/gallery/bns/index.html), 2026-06-04, LORENE. Densidade equatorial reconstruída e renderizada pelo Studio, plano 5. Ondas esquemáticas. / Equatorial density reconstructed and rendered by the Studio, shot 5. Schematic waves.
+
+### Filamentos de SN 2010jl / Filaments of SN 2010jl
+
+AstroKelvin Studio · Transients V4.1. Composição em quatro bandas com cores atribuídas. Modos de Rayleigh–Taylor sobre a casca da V4 e dispersão de uma camada isotérmica simulada em 2D. / Four-band composite in assigned colours. Rayleigh–Taylor modes on the V4 shell and dispersion from a 2D isothermal layer model.

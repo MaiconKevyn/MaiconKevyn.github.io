@@ -55,6 +55,25 @@ const scenes = [
     ]
   },
   {
+    "id": "clumps41",
+    "skill": "Transients · V4.1",
+    "seconds": 8,
+    "pt": [
+      "Filamentos de SN 2010jl",
+      "Como surgem as dobras da casca?",
+      "De 0,45 a 430 dias",
+      "Acompanhe os arcos até 4,9 s, quando a supernova tem 175 dias no modelo. A V4.1 combina o crescimento de instabilidades de Rayleigh–Taylor com a largura de uma camada fria calculada em duas dimensões.",
+      "As cores são atribuídas, o tempo é comprimido e a posição dos filamentos é hipotética. O alargamento local entra como uma estimativa estatística."
+    ],
+    "en": [
+      "Filaments of SN 2010jl",
+      "What makes the shell fold?",
+      "From 0.45 to 430 days",
+      "Follow the arcs to 4.9 s, when the model reaches day 175. V4.1 combines Rayleigh–Taylor growth with the width of a cold layer calculated in two dimensions.",
+      "Colours are assigned, time is compressed and filament positions are hypothetical. The local broadening is a statistical estimate."
+    ]
+  },
+  {
     "id": "clumps",
     "skill": "Transients · V4",
     "seconds": 8,
@@ -600,7 +619,7 @@ let playing = !reduced.matches, visible = true;
 const buttons = scenes.map(({id,seconds}, i) => {
   const b = document.createElement('button');
   b.className = 'film';
-  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=f42643a08b56" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
+  b.innerHTML = '<span class="pic"><img alt="" src="media/gallery.webp?v=0be78e9b4fb8" style="left:-'+(i%4*100)+'%;top:-'+(Math.floor(i/4)*100)+'%"><small>0:'+String(seconds).padStart(2,'0')+'</small></span><b></b>';
   const tag = document.createElement('span');
   tag.className = 'module';
   tag.textContent = scenes[i].skill;
